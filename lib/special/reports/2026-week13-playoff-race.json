@@ -5,6 +5,10 @@
  "title": "The Playoff Race",
  "subtitle": "Champ Kind and the Channel 4 News Team break down the final two weeks",
  "preheader": "Brozerker leads but has no quarterback. Two weeks, three paid spots, one Golden Jacket.",
+ "scheduledSend": {
+  "at": "2026-12-03T23:00:00Z",
+  "to": "league"
+ },
  "data": {
   "season": "2026",
   "leagueName": "BSFFL",
@@ -6518,87 +6522,87 @@
    {
     "heading": "What's on the Line",
     "table": "stakes",
-    "dialogue": "Ed: Before you clowns get going, the stakes. First place takes 40% of the pot and the Golden Jacket, second takes 20%, third takes 10%. Everybody else gets a firm handshake.\nVeronica: And it isn't only money. The top three choose their first-round playoff opponents, which means the difference between third and fourth could decide who you face in the playoffs.\nBrick: I like choosing things. Yesterday I chose a sandwich.\nChamp: Every team can bank up to 15 all-play wins a week, so with 30 still on the table, nobody's leaving early. Except the three teams already eliminated. Cookie Monster, Ninerninersix, Brock's Love Hall: go get a sandwich with Brick."
+    "dialogue": "Ed: Before you clowns get going, the stakes. First place takes 40% of the pot and the Golden Jacket, second takes 20%, third takes 10%, and the top three pick their first-round playoff opponents. Everybody else gets a firm handshake.\nChamp: Every team can bank up to 15 all-play wins a week, so with 30 still on the table, nobody's leaving early. Except the three teams already eliminated. Cookie Monster, Ninerninersix, Brock's Love Hall: go get a sandwich."
    },
    {
     "heading": "The Race for the Golden Jacket",
     "table": "money",
-    "dialogue": "Champ: Here's your money board. Brozerker sits on top at 129-51, three wins clear of Tucker Kraft Foods, with Scissor Me Timbers holding the last paid seat at 121-59.\nRon: The simulation computer, which I am told is very smart, gives Brozerker a 55% chance at the Golden Jacket and Tucker Kraft Foods 33%. Everyone else gazes up at them like children at a parade float.\nVeronica: But look at the projection column. If every team scores exactly what Sleeper projects, Tucker Kraft Foods finishes first, SuperKamarioWorld jumps to second, and Brozerker falls all the way to fourth. Hold that thought, because the reason is about to walk in without a quarterback.\nChamp: And the fight for third is a cage match. Scissor Me Timbers, SuperKamarioWorld, The Treemeister and jcrispino11 are separated by eight wins, and two of them are separated by 0.2 total points. Two-tenths! I've had sneezes worth more than that."
+    "dialogue": "Champ: Here's your money board. Brozerker sits on top at 129-51, three wins clear of Tucker Kraft Foods, with Scissor Me Timbers holding the last paid seat at 121-59. The simulation gives Brozerker a 55% chance at the Golden Jacket and Tucker Kraft Foods 33%. And the fight for third is a cage match: four teams within eight wins, two of them separated by 0.2 total points. I've had sneezes worth more than that.\nVeronica: But look at the projection column. If every team scores exactly what Sleeper projects, Tucker Kraft Foods finishes first, SuperKamarioWorld jumps to second, and Brozerker falls all the way to fourth. The reason is about to walk in without a quarterback."
    },
    {
     "heading": "1st: Brozerker, Front-Runner Seeking Quarterback",
     "teams": [
      "Brozerker"
     ],
-    "dialogue": "Champ: Brozerker, ladies and gentlemen. Best record in the league, most points in the league at 1,241.7, and a 92% chance to finish in the money.\nRon: There's just one small problem. Tyler Shough is listed Out, and there's no other quarterback on this roster. Right now Brozerker's QB slot projects for exactly zero points.\nBrick: Zero is my favorite number. It's round.\nVeronica: Add Christian Watson, also listed Out, and Brozerker projects 87.6 in week 13 and 84.9 in week 14. That's 10th in the league both weeks. A front-runner scoring like a mid-table team is how a three-win lead disappears.\nChamp: The good news is Jaxon Smith-Njigba. He's averaging 22.5 a game and gets Dallas, then the Giants. JSN can carry a lot of weight, just not the weight of an empty quarterback slot. Get to the waiver wire, Brozerker. Get there yesterday."
+    "dialogue": "Champ: Brozerker, ladies and gentlemen. Best record in the league, most points in the league at 1,241.7, and a 92% chance to finish in the money. Just one small problem: Tyler Shough is listed Out, and there's no other quarterback on this roster, so the QB slot projects for exactly zero.\nVeronica: Add Christian Watson, also listed Out, and Brozerker projects 87.6 in week 13 and 84.9 in week 14, 10th in the league both weeks. Jaxon Smith-Njigba, averaging 22.5 with Dallas and the Giants ahead, can carry a lot, just not an empty quarterback slot. Get to the waiver wire."
    },
    {
     "heading": "2nd: Tucker Kraft Foods, Lurking",
     "teams": [
      "Tucker Kraft Foods"
     ],
-    "dialogue": "Champ: Tucker Kraft Foods! 126-54, three wins back, and owners of the scariest week 14 in the league. Sleeper projects them for 108.7 that week, number one in all of BSFFL.\nRon: The engine is Jahmyr Gibbs. Averaging 27.7 points a game, projected for 25.0 against Atlanta and 28.3 against Tennessee. That man runs like he owes somebody money.\nBrian: And the namesake is showing up too. Tucker Kraft projects 9.3 against the Saints, 2.3 better than his average. A man who catches footballs and lends his name to a fantasy franchise. That's what I call a brand.\nVeronica: The worries: Joe Burrow is listed Questionable, Ashton Jeanty is on bye in week 13, and two receivers, Parker Washington and Denzel Boston, are listed Out. Week 13 projects a modest 91.7, sixth in the league. Survive week 13, and week 14 is built for a charge.\nChamp: The numbers: 33% to win the jacket and 85% to finish top three. And it's tight enough that a tie is real. If they finish level on wins, Brozerker holds a 4.2-point edge in the tiebreak. WHAMMY!"
+    "dialogue": "Champ: Tucker Kraft Foods! 126-54, three wins back, and owners of the scariest week 14 in the league: 108.7 projected, number one in BSFFL. That's a 33% shot at the jacket and 85% to finish top three, and if they tie Brozerker on wins, Brozerker holds a 4.2-point tiebreak edge. WHAMMY!\nBrian: The engine is Jahmyr Gibbs, averaging 27.7 and projected for 25.0 against Atlanta and 28.3 against Tennessee. The worries are Joe Burrow, listed Questionable, Ashton Jeanty's week 13 bye and two receivers listed Out. And the namesake shows up: Tucker Kraft projects 2.3 above his average against the Saints. That's what I call a brand."
    },
    {
     "heading": "3rd: Scissor Me Timbers, Clinging to the Last Paid Seat",
     "teams": [
      "Scissor Me Timbers"
     ],
-    "dialogue": "Champ: Scissor Me Timbers holds third at 121-59, four wins clear of SuperKamarioWorld. That's the last seat at the money table, and everybody behind them wants it.\nRon: Week 13 sets up nicely: 97.1 projected, second best in the league. Caleb Williams, listed Questionable, projects 18.2 against Jacksonville.\nVeronica: Week 14 is where it gets dicey. Dallas is on bye, so CeeDee Lamb and kicker Brandon Aubrey both sit, and Tee Higgins and Josh Jacobs are listed Out. The projection drops to 86.7, ninth in the league.\nBrick: Chuba Hubbard plays Minnesota in week 13. He's projected 7.3 points below his average. I've heard Minnesota is cold. Maybe that's why.\nChamp: A 56% chance to stay in the top three and a 9% shot at the whole thing. And here's the kicker. Literally. Find a kicker for week 14."
+    "dialogue": "Champ: Scissor Me Timbers holds the last paid seat at 121-59, four wins clear of SuperKamarioWorld, with a 56% chance to stay in the top three and a 9% shot at the jacket. Week 13 sets up nicely at 97.1 projected, second best in the league.\nRon: Week 14 is where it gets dicey. Dallas is on bye, taking CeeDee Lamb and kicker Brandon Aubrey, and Tee Higgins and Josh Jacobs are listed Out, so the projection drops to 86.7, ninth in the league. Find a kicker, Scissor Me Timbers. That's not a pun. That's journalism."
    },
    {
     "heading": "4th: SuperKamarioWorld, the Hottest Projection in Town",
     "teams": [
      "SuperKamarioWorld"
     ],
-    "dialogue": "Champ: SuperKamarioWorld! 117-63, four wins out of third, and trailing Scissor Me Timbers by 0.2 points on the season. That's two receiving yards. Two! A guy tripping over the first-down marker!\nRon: And this team is surging. Sleeper projects SuperKamarioWorld for 100.3 in week 13, the best in the league, and 96.1 in week 14, third best. If the projections hold, they finish second overall.\nVeronica: Trevor Lawrence projects 18.1 against Chicago and 19.5 against Pittsburgh, and Luther Burden III draws Miami in week 14, 3.2 above his average. The holes: Bhayshul Tuten is listed Out, and Trey McBride is on bye in week 14.\nBrian: McBride on bye in the biggest week of the year. That's like putting on your finest cologne for a date and finding out it's been moved to a phone call.\nChamp: The simulation says 33% for a top-three finish. The projections say second place. I say this is the team nobody wants in their rearview mirror."
+    "dialogue": "Champ: SuperKamarioWorld! 117-63, four wins out of third, and trailing Scissor Me Timbers by 0.2 points on the season. That's two receiving yards! And they're surging: 100.3 projected in week 13, best in the league, and 96.1 in week 14, third best. If projections hold, they finish second overall.\nBrian: Trevor Lawrence projects 18.1 and 19.5, and Luther Burden III draws Miami, 3.2 above his average. But Bhayshul Tuten is listed Out, and Trey McBride is on bye in week 14. That's like putting on your finest cologne for a date that got moved to a phone call."
    },
    {
     "heading": "5th: The Treemeister, the Tiebreak King",
     "teams": [
      "The Treemeister"
     ],
-    "dialogue": "Champ: The Treemeister sits fifth at 115-65, six wins out of third. But here's what makes them dangerous: 1,222.4 points, more than Scissor Me Timbers and SuperKamarioWorld. If this race ends in a tie, The Treemeister wins it.\nRon: Consistency is their calling card. Projected 96.8 in week 13 and 95.7 in week 14, third and fourth in the league. Jayden Daniels draws Tennessee, 2.7 above his average.\nBrick: Zach Charbonnet is projected 5.7 above his average. He's also listed Questionable. I'm also questionable. We have a lot in common.\nVeronica: Zay Flowers is on bye in week 13, but otherwise there are no glaring holes. The one soft spot is kicker Tyler Bass, who faces New England and Green Bay and projects below his average both weeks.\nChamp: A 25% chance at the money and a near-lock for the playoffs. The Treemeister needs to make up six wins in two weeks. Doable. Not easy. But doable."
+    "dialogue": "Champ: The Treemeister sits fifth at 115-65, six wins out of third, with a 25% chance at the money. The secret weapon: 1,222.4 points, more than Scissor Me Timbers and SuperKamarioWorld, so if this race ends in a tie, The Treemeister wins it.\nBrick: They project 96.8 and 95.7, third and fourth in the league. Jayden Daniels gets Tennessee, and Zay Flowers is on bye in week 13. Zach Charbonnet is listed Questionable. I'm also questionable. We have a lot in common."
    },
    {
     "heading": "6th: jcrispino11, the Long Shot With a Safety Net",
     "teams": [
      "jcrispino11"
     ],
-    "dialogue": "Champ: jcrispino11 is 113-67, eight wins out of third but 19 wins clear of seventh. The playoffs are all but locked. The money is a long shot.\nRon: A 9% chance at the top three. Not zero. In this business, Champ, 9% is what we call a story.\nVeronica: Week 13 brings a problem: kicker Jason Sanders is on bye with the Jets, and there's no other kicker on the roster. In week 14, Javonte Williams, averaging 17.4, is on bye with Dallas.\nChamp: On the bright side, jcrispino11 owns both sides of Detroit vs. Atlanta in week 13: Jared Goff, plus Bijan Robinson and Drake London, with London projected 3.7 above his average. If that game turns into a shootout, so does jcrispino11's week."
+    "dialogue": "Champ: jcrispino11 is 113-67, eight wins out of third but 19 clear of seventh. The playoffs are all but locked, and the money is a 9% long shot. Week 13 brings a kicker problem: Jason Sanders is on bye with the Jets and there's no other kicker on the roster. Then Javonte Williams, averaging 17.4, sits on bye in week 14.\nRon: But jcrispino11 owns both sides of Detroit vs. Atlanta in week 13: Jared Goff, plus Bijan Robinson and Drake London. If that game turns into a shootout, so does their week. Nine percent, Champ. In this business, nine percent is a story."
    },
    {
     "heading": "The Race for 8th",
     "table": "bubble",
-    "dialogue": "Champ: Now let's head down to the bubble, where the money's gone but the sweat is real. Jalowiecki holds seventh at 94-86, and Egbuka Matata holds the final playoff spot at 90-90.\nRon: Behind them, Sunday Scaries is five wins back at 85-95, and VinegarStrokes44 is six back at 84-96. That's the race.\nVeronica: One quirk. VinegarStrokes44 has fewer wins than Sunday Scaries but better playoff odds, 27% to 22%, because they've scored 38.4 more points. They'd also beat Egbuka Matata in a tie. Points matter.\nBrick: Points are like wins, but for the second time."
+    "dialogue": "Champ: Now down to the bubble, where the money's gone but the sweat is real. Jalowiecki holds seventh at 94-86 and Egbuka Matata holds the final playoff spot at 90-90. Sunday Scaries is five wins back, and VinegarStrokes44 is six back.\nVeronica: One quirk: VinegarStrokes44 has fewer wins than Sunday Scaries but better playoff odds, 27% to 22%, because they've scored 38.4 more points. They'd also beat Egbuka Matata in a tie. Points matter."
    },
    {
     "heading": "7th: Jalowiecki, Holding the Door",
     "teams": [
      "Jalowiecki"
     ],
-    "dialogue": "Champ: Jalowiecki has an 84% chance to make the playoffs and sits nine wins clear of ninth place. Not a lock, but you can see the lock from here.\nRon: The problem in week 13: the Raiders defense is on bye, and there's no other defense on this roster. Jalowiecki needs to stream one or start a defense projected for nothing.\nVeronica: Bo Nix gets Miami, 3.4 above his average, and Ja'Marr Chase projects 14.8 against Cleveland. Christian McCaffrey has tough draws both weeks, against the Giants and the Rams. Sleeper likes Bryce Young over Bo Nix in week 14.\nBrick: Bryce Young is young. It's right there in his name.\nChamp: Sleeper projects Jalowiecki to finish exactly seventh. Grab a defense and keep the door shut."
+    "dialogue": "Champ: Jalowiecki has an 84% chance to make the playoffs and sits nine wins clear of ninth. You can see the lock from here, but the Raiders defense is on bye in week 13 and there's no other defense on the roster.\nVeronica: Bo Nix gets Miami, 3.4 above his average, and Ja'Marr Chase projects 14.8 against Cleveland, while Christian McCaffrey has tough draws against the Giants and the Rams. Sleeper projects Jalowiecki to finish exactly seventh. Stream a defense and keep the door shut."
    },
    {
     "heading": "8th: Egbuka Matata, on the Line",
     "teams": [
      "Egbuka Matata"
     ],
-    "dialogue": "Champ: Egbuka Matata, 90-90, the most perfectly .500 team in America, holding the eighth and final playoff spot with a 61% chance to keep it.\nRon: Week 13 is the problem. Kenneth Walker III, averaging 22.9, is listed Out, and kicker Spencer Shrader is on bye with Indianapolis. The projection is 85.5, 12th in the league.\nVeronica: Then week 14 flips. If Walker is back, Egbuka Matata projects 97.6, second best in the league. That week could punch their ticket, but Walker's status might decide their season.\nBrian: Chimere Dike projects above his average both weeks. Dike. A name with real style.\nChamp: Five wins of cushion over Sunday Scaries, six over VinegarStrokes44. Hakuna matata? Not yet. Find a kicker, Egbuka Matata."
+    "dialogue": "Champ: Egbuka Matata, 90-90, the most perfectly .500 team in America, holding the final playoff spot with a 61% chance to keep it. Five wins of cushion over Sunday Scaries, six over VinegarStrokes44.\nRon: Week 13 is the problem. Kenneth Walker III, averaging 22.9, is listed Out, and kicker Spencer Shrader is on bye, so they project 85.5, 12th in the league. If Walker is back for week 14, they project 97.6, second best. Hakuna matata? Not yet."
    },
    {
     "heading": "9th: Sunday Scaries, Five Back and Missing a Star",
     "teams": [
      "Sunday Scaries"
     ],
-    "dialogue": "Champ: Sunday Scaries sits five wins behind Egbuka Matata at 85-95, with a 22% chance to crash the party.\nRon: Week 13 is brutal. Jonathan Taylor, averaging 15.7, is on bye with Indianapolis, and Braelon Allen is on bye with the Jets. Two running backs, one bye week, zero mercy.\nVeronica: Sam Darnold is the bright spot, projected 20.3 against Dallas, 5.5 above his average. In week 14 Taylor returns, and Amon-Ra St. Brown draws Tennessee, 2.6 above his average.\nBrick: Sunday Scaries. I get scared on Sundays. And Mondays. Sometimes during lunch.\nChamp: To catch Egbuka Matata, they need to outscore them by five all-play wins over two weeks. That's one big week and a little help. Possible. Go win it."
+    "dialogue": "Champ: Sunday Scaries is five wins behind Egbuka Matata at 85-95, with a 22% chance to crash the party. Week 13 is brutal: Jonathan Taylor and Braelon Allen are both on bye.\nBrick: Sam Darnold gets Dallas, 5.5 above his average. In week 14 Taylor is back and Amon-Ra St. Brown draws Tennessee. I get scared on Sundays. And Mondays. Sometimes during lunch."
    },
    {
     "heading": "10th: VinegarStrokes44, a Week 13 Push, Then No Quarterback",
     "teams": [
      "VinegarStrokes44"
     ],
-    "dialogue": "Champ: VinegarStrokes44, 84-96, six wins back, but holding the points tiebreak over both Egbuka Matata and Sunday Scaries. That's how you get to 27% playoff odds from tenth place.\nRon: Week 13 projects a strong 92.7, fourth in the league, with Justin Jefferson facing Carolina, 3.0 above his average.\nVeronica: Then week 14 falls off a cliff. Dallas is on bye, which takes Dak Prescott, averaging 22.5, and George Pickens. There's no other quarterback on the roster, so the week 14 projection is 76.3, 15th in the league.\nBrian: You can't go to the big dance without a date, and you can't win a fantasy week without a quarterback.\nChamp: Win week 13 big and grab a quarterback for week 14. That's the whole plan. Write it on your hand."
+    "dialogue": "Champ: VinegarStrokes44 is 84-96 and six wins back, but holds the points tiebreak over Egbuka Matata and Sunday Scaries. That's how you get 27% playoff odds from tenth place. Week 13 projects 92.7, fourth best, with Justin Jefferson facing Carolina.\nBrian: Then week 14 falls off a cliff. Dallas is on bye, taking Dak Prescott and George Pickens, and there's no other quarterback on the roster, so they project 76.3, 15th in the league. You can't go to the big dance without a date, and you can't win a fantasy week without a quarterback."
    },
    {
     "heading": "The Long Shots",
@@ -6607,12 +6611,12 @@
      "Talk Purdy To Me",
      "Drake “Mac Jones” Maye"
     ],
-    "dialogue": "Champ: Three teams are still mathematically alive and practically on life support. mpeerless is 12 wins back with a 4% chance. Talk Purdy To Me is 14 back at 2%. Drake “Mac Jones” Maye is 15 back at 1%.\nRon: Talk Purdy To Me without Brock Purdy, who's listed Out. Drake “Mac Jones” Maye without Drake Maye, who's also listed Out. I have never seen two teams so personally betrayed by their own names.\nBrick: I named a team after my lamp once. The lamp played great.\nVeronica: mpeerless has Josh Allen, and the Broncos defense gets Miami, 4.0 above its average. But Derrick Henry is on bye in week 13 and their kicker projects for zero. They'd need two monster weeks and a collapse in front of them.\nChamp: Never say never. Actually, maybe say it a little."
+    "dialogue": "Champ: Three teams are mathematically alive and practically on life support: mpeerless is 12 wins back at 4%, Talk Purdy To Me is 14 back at 2%, and Drake “Mac Jones” Maye is 15 back at 1%. mpeerless has Josh Allen, but Derrick Henry is on bye in week 13 and the kicker projects for zero.\nRon: Talk Purdy To Me without Brock Purdy, who's listed Out. Drake “Mac Jones” Maye without Drake Maye, also listed Out. I have never seen two teams so personally betrayed by their own names."
    },
    {
     "heading": "Bye-Week and Injury Watch",
     "table": "watch",
-    "dialogue": "Brian: A public-service announcement from the best-smelling man in the newsroom. If your kicker, defense or quarterback is on bye, the waiver wire is open. Use it.\nVeronica: And injury designations will change before Sunday. A player listed Out today might play, and a Questionable tag can go either way. Check before kickoff.\nVeronica: Also circle Detroit vs. Atlanta in week 13. Jared Goff, Bijan Robinson and Drake London are on jcrispino11, Jahmyr Gibbs is on Tucker Kraft Foods, Amon-Ra St. Brown is on Sunday Scaries, and Jameson Williams is on Egbuka Matata. Six players from tonight's report are in one game.\nBrick: I'll be watching. I have a TV."
+    "dialogue": "Brian: A public-service announcement from the best-smelling man in the newsroom. If your kicker, defense or quarterback is on bye, the waiver wire is open. Use it.\nVeronica: And circle Detroit vs. Atlanta in week 13. Jared Goff, Bijan Robinson and Drake London are on jcrispino11, Jahmyr Gibbs is on Tucker Kraft Foods, Amon-Ra St. Brown is on Sunday Scaries, and Jameson Williams is on Egbuka Matata. Six players from tonight's report, one game."
    },
    {
     "dialogue": "Champ: That's the report. Two weeks, three paid spots, one Golden Jacket, and one very nervous Brozerker in search of a quarterback.\nRon: I'm Ron Burgundy. Stay classy, BSFFL.\nChamp: And I'm Champ Kind. WHAMMY! We'll see you after week 13."
