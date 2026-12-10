@@ -1,0 +1,4572 @@
+{
+ "slug": "2026-week14-final-race",
+ "type": "playoff-race",
+ "subject": "BSFFL Final Week: Channel 9 Has Taken Over This Broadcast",
+ "title": "The Final Week",
+ "subtitle": "Wes Mantooth and Channel 9 have hijacked the Channel 4 feed",
+ "preheader": "Wes Mantooth grades Channel 4's predictions and calls the final week: one jacket, two paid spots, one playoff ticket.",
+ "brand": {
+  "station": "Channel 9 Evening News",
+  "color": "#0c4a6e",
+  "banner": "⚠️ Channel 9 has taken over this broadcast",
+  "bannerColor": "#b45309"
+ },
+ "scheduledSend": {
+  "at": "2026-12-10T23:00:00Z",
+  "to": "league"
+ },
+ "data": {
+  "season": "2026",
+  "leagueName": "BSFFL",
+  "snapshotDate": "Thursday, December 10",
+  "throughWeek": 13,
+  "remainingWeeks": [
+   14
+  ],
+  "maxWinsPerWeek": 15,
+  "playoffTeams": 8,
+  "payouts": [
+   0.4,
+   0.2,
+   0.1
+  ],
+  "byeTeams": {
+   "14": [
+    "ARI",
+    "DAL"
+   ]
+  },
+  "teams": [
+   {
+    "rank": 1,
+    "roster_id": 6,
+    "team": "Brozerker",
+    "manager": "Brozerker",
+    "wins": 142,
+    "losses": 53,
+    "pointsFor": 1351.1,
+    "avgPoints": 103.9,
+    "gamesBack": 0,
+    "winsBehind": {
+     "first": 0,
+     "third": -12,
+     "eighth": -44
+    },
+    "teamAbove": null,
+    "teamBelow": {
+     "team": "Tucker Kraft Foods",
+     "winsBehind": 11,
+     "pointsBehind": 43.6
+    },
+    "odds": {
+     "first": 0.952,
+     "second": 0.043,
+     "third": 0.004,
+     "top3": 1,
+     "playoffs": 1,
+     "avgSeed": 1.1,
+     "projectedWins": 151.7,
+     "expectedPayoutShare": 0.39
+    },
+    "math": {
+     "maxPossibleWins": 157,
+     "goldenJacket": "alive",
+     "top3": "clinched",
+     "playoffs": "clinched"
+    },
+    "projection": {
+     "finalRank": 1,
+     "finalWins": 153,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 94.2,
+       "leagueRankThisWeek": 5,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Jaxon Smith-Njigba",
+         "pos": "WR",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 18.7,
+         "seasonAverage": 20.9
+        },
+        {
+         "name": "Christian Watson",
+         "pos": "WR",
+         "nflTeam": "GB",
+         "opponent": "BUF",
+         "projected": 14.1,
+         "seasonAverage": 15.9,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Jacoby Brissett",
+         "pos": "QB",
+         "nflTeam": "BAL",
+         "opponent": "TB",
+         "projected": 13.1,
+         "seasonAverage": 14.5
+        }
+       ],
+       "favorableMatchups": [],
+       "toughMatchups": [
+        {
+         "name": "Jaylen Warren",
+         "pos": "RB",
+         "nflTeam": "PIT",
+         "opponent": "JAX",
+         "projected": 10.1,
+         "seasonAverage": 12.8,
+         "vsAverage": -2.7
+        },
+        {
+         "name": "Jaxon Smith-Njigba",
+         "pos": "WR",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 18.7,
+         "seasonAverage": 20.9,
+         "vsAverage": -2.2
+        },
+        {
+         "name": "Chase Brown",
+         "pos": "RB",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 8.2,
+         "seasonAverage": 10.3,
+         "vsAverage": -2.1
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [],
+       "coreInjured": [
+        {
+         "name": "Christian Watson",
+         "pos": "WR",
+         "nflTeam": "GB",
+         "opponent": "BUF",
+         "projected": 14.1,
+         "seasonAverage": 15.9,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Jacoby Brissett",
+         "pos": "QB",
+         "nflTeam": "BAL",
+         "opponent": "TB",
+         "projected": 13.1,
+         "seasonAverage": 14.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Jaylen Warren",
+         "pos": "RB",
+         "nflTeam": "PIT",
+         "opponent": "JAX",
+         "projected": 10.1,
+         "seasonAverage": 12.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Chase Brown",
+         "pos": "RB",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 8.2,
+         "seasonAverage": 10.3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Jaxon Smith-Njigba",
+         "pos": "WR",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 18.7,
+         "seasonAverage": 20.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Christian Watson",
+         "pos": "WR",
+         "nflTeam": "GB",
+         "opponent": "BUF",
+         "projected": 14.1,
+         "seasonAverage": 15.9,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Carnell Tate",
+         "pos": "WR",
+         "nflTeam": "TEN",
+         "opponent": "DET",
+         "projected": 12.4,
+         "seasonAverage": 11.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Jake Bates",
+         "pos": "K",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 9.1,
+         "seasonAverage": 9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Seattle Seahawks",
+         "pos": "DEF",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 8.5,
+         "seasonAverage": 8.3,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 2,
+    "roster_id": 7,
+    "team": "Tucker Kraft Foods",
+    "manager": "Butch19735",
+    "wins": 131,
+    "losses": 64,
+    "pointsFor": 1307.5,
+    "avgPoints": 100.6,
+    "gamesBack": 11,
+    "winsBehind": {
+     "first": 11,
+     "third": -1,
+     "eighth": -33
+    },
+    "teamAbove": {
+     "team": "Brozerker",
+     "winsAhead": 11,
+     "pointsAhead": 43.6
+    },
+    "teamBelow": {
+     "team": "Scissor Me Timbers",
+     "winsBehind": 1,
+     "pointsBehind": 8.7
+    },
+    "odds": {
+     "first": 0.031,
+     "second": 0.494,
+     "third": 0.297,
+     "top3": 0.821,
+     "playoffs": 1,
+     "avgSeed": 2.7,
+     "projectedWins": 140.2,
+     "expectedPayoutShare": 0.141
+    },
+    "math": {
+     "maxPossibleWins": 146,
+     "goldenJacket": "alive",
+     "top3": "alive",
+     "playoffs": "clinched"
+    },
+    "projection": {
+     "finalRank": 2,
+     "finalWins": 146,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 102.1,
+       "leagueRankThisWeek": 1,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Jahmyr Gibbs",
+         "pos": "RB",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 24.8,
+         "seasonAverage": 27.1,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Joe Burrow",
+         "pos": "QB",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 19.3,
+         "seasonAverage": 24,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Ashton Jeanty",
+         "pos": "RB",
+         "nflTeam": "LV",
+         "opponent": "LAC",
+         "projected": 13.7,
+         "seasonAverage": 13.7
+        }
+       ],
+       "favorableMatchups": [],
+       "toughMatchups": [
+        {
+         "name": "Joe Burrow",
+         "pos": "QB",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 19.3,
+         "seasonAverage": 24,
+         "vsAverage": -4.7,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Jahmyr Gibbs",
+         "pos": "RB",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 24.8,
+         "seasonAverage": 27.1,
+         "vsAverage": -2.3,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Parker Washington",
+         "pos": "WR",
+         "nflTeam": "JAX",
+         "opponent": "PIT",
+         "projected": 11.4,
+         "seasonAverage": 13.4,
+         "vsAverage": -2,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [],
+       "coreInjured": [
+        {
+         "name": "Jahmyr Gibbs",
+         "pos": "RB",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 24.8,
+         "seasonAverage": 27.1,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Joe Burrow",
+         "pos": "QB",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 19.3,
+         "seasonAverage": 24,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Parker Washington",
+         "pos": "WR",
+         "nflTeam": "JAX",
+         "opponent": "PIT",
+         "projected": 11.4,
+         "seasonAverage": 13.4,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Denzel Boston",
+         "pos": "WR",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 8.4,
+         "seasonAverage": 8.3,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Joe Burrow",
+         "pos": "QB",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 19.3,
+         "seasonAverage": 24,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "RB",
+         "name": "Jahmyr Gibbs",
+         "pos": "RB",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 24.8,
+         "seasonAverage": 27.1,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "FLEX",
+         "name": "Ashton Jeanty",
+         "pos": "RB",
+         "nflTeam": "LV",
+         "opponent": "LAC",
+         "projected": 13.7,
+         "seasonAverage": 13.7,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Parker Washington",
+         "pos": "WR",
+         "nflTeam": "JAX",
+         "opponent": "PIT",
+         "projected": 11.4,
+         "seasonAverage": 13.4,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Denzel Boston",
+         "pos": "WR",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 8.4,
+         "seasonAverage": 8.3,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Tucker Kraft",
+         "pos": "TE",
+         "nflTeam": "GB",
+         "opponent": "BUF",
+         "projected": 8.4,
+         "seasonAverage": 6.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Evan McPherson",
+         "pos": "K",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 8,
+         "seasonAverage": 8.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Jacksonville Jaguars",
+         "pos": "DEF",
+         "nflTeam": "JAX",
+         "opponent": "PIT",
+         "projected": 8.1,
+         "seasonAverage": 7.5,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 3,
+    "roster_id": 4,
+    "team": "Scissor Me Timbers",
+    "manager": "cannatac",
+    "wins": 130,
+    "losses": 65,
+    "pointsFor": 1298.9,
+    "avgPoints": 99.9,
+    "gamesBack": 12,
+    "winsBehind": {
+     "first": 12,
+     "third": 0,
+     "eighth": -32
+    },
+    "teamAbove": {
+     "team": "Tucker Kraft Foods",
+     "winsAhead": 1,
+     "pointsAhead": 8.7
+    },
+    "teamBelow": {
+     "team": "The Treemeister",
+     "winsBehind": 5,
+     "pointsBehind": -20.4
+    },
+    "odds": {
+     "first": 0.016,
+     "second": 0.377,
+     "third": 0.363,
+     "top3": 0.757,
+     "playoffs": 1,
+     "avgSeed": 2.9,
+     "projectedWins": 139,
+     "expectedPayoutShare": 0.118
+    },
+    "math": {
+     "maxPossibleWins": 145,
+     "goldenJacket": "alive",
+     "top3": "alive",
+     "playoffs": "clinched"
+    },
+    "projection": {
+     "finalRank": 3,
+     "finalWins": 140,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 94,
+       "leagueRankThisWeek": 6,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Caleb Williams",
+         "pos": "QB",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 18.8,
+         "seasonAverage": 19.7
+        },
+        {
+         "name": "Chuba Hubbard",
+         "pos": "RB",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 18,
+         "seasonAverage": 20.4
+        },
+        {
+         "name": "Tee Higgins",
+         "pos": "WR",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 12.5,
+         "seasonAverage": 15.6,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "favorableMatchups": [],
+       "toughMatchups": [
+        {
+         "name": "Tee Higgins",
+         "pos": "WR",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 12.5,
+         "seasonAverage": 15.6,
+         "vsAverage": -3.1,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Chuba Hubbard",
+         "pos": "RB",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 18,
+         "seasonAverage": 20.4,
+         "vsAverage": -2.4
+        },
+        {
+         "name": "Los Angeles Rams",
+         "pos": "DEF",
+         "nflTeam": "LAR",
+         "opponent": "SF",
+         "projected": 5.6,
+         "seasonAverage": 7.8,
+         "vsAverage": -2.2
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [
+        {
+         "name": "CeeDee Lamb",
+         "pos": "WR",
+         "nflTeam": "DAL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 18.7,
+         "injuryStatus": "Questionable",
+         "onBye": true
+        },
+        {
+         "name": "Ryan Flournoy",
+         "pos": "WR",
+         "nflTeam": "DAL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 7,
+         "onBye": true
+        }
+       ],
+       "coreInjured": [
+        {
+         "name": "CeeDee Lamb",
+         "pos": "WR",
+         "nflTeam": "DAL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 18.7,
+         "injuryStatus": "Questionable",
+         "onBye": true
+        },
+        {
+         "name": "Tee Higgins",
+         "pos": "WR",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 12.5,
+         "seasonAverage": 15.6,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Josh Jacobs",
+         "pos": "RB",
+         "nflTeam": "GB",
+         "opponent": "BUF",
+         "projected": 11.5,
+         "seasonAverage": 11.9,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Malik Nabers",
+         "pos": "WR",
+         "nflTeam": "NYG",
+         "opponent": "SEA",
+         "projected": 10.5,
+         "seasonAverage": 11.4,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Caleb Williams",
+         "pos": "QB",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 18.8,
+         "seasonAverage": 19.7,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Chuba Hubbard",
+         "pos": "RB",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 18,
+         "seasonAverage": 20.4,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Josh Jacobs",
+         "pos": "RB",
+         "nflTeam": "GB",
+         "opponent": "BUF",
+         "projected": 11.5,
+         "seasonAverage": 11.9,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Tee Higgins",
+         "pos": "WR",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 12.5,
+         "seasonAverage": 15.6,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Malik Nabers",
+         "pos": "WR",
+         "nflTeam": "NYG",
+         "opponent": "SEA",
+         "projected": 10.5,
+         "seasonAverage": 11.4,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Omar Cooper Jr.",
+         "pos": "WR",
+         "nflTeam": "NYJ",
+         "opponent": "DEN",
+         "projected": 7.8,
+         "seasonAverage": 8.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Matt Gay",
+         "pos": "K",
+         "nflTeam": "LV",
+         "opponent": "LAC",
+         "projected": 9.3,
+         "seasonAverage": 9.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Los Angeles Rams",
+         "pos": "DEF",
+         "nflTeam": "LAR",
+         "opponent": "SF",
+         "projected": 5.6,
+         "seasonAverage": 7.8,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 4,
+    "roster_id": 1,
+    "team": "The Treemeister",
+    "manager": "mburrill",
+    "wins": 125,
+    "losses": 70,
+    "pointsFor": 1319.3,
+    "avgPoints": 101.5,
+    "gamesBack": 17,
+    "winsBehind": {
+     "first": 17,
+     "third": 5,
+     "eighth": -27
+    },
+    "teamAbove": {
+     "team": "Scissor Me Timbers",
+     "winsAhead": 5,
+     "pointsAhead": -20.4
+    },
+    "teamBelow": {
+     "team": "SuperKamarioWorld",
+     "winsBehind": 6,
+     "pointsBehind": 46.4
+    },
+    "odds": {
+     "first": 0,
+     "second": 0.084,
+     "third": 0.297,
+     "top3": 0.381,
+     "playoffs": 1,
+     "avgSeed": 3.8,
+     "projectedWins": 134.3,
+     "expectedPayoutShare": 0.047
+    },
+    "math": {
+     "maxPossibleWins": 140,
+     "goldenJacket": "eliminated",
+     "top3": "alive",
+     "playoffs": "clinched"
+    },
+    "projection": {
+     "finalRank": 4,
+     "finalWins": 139,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 98.2,
+       "leagueRankThisWeek": 2,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Jayden Daniels",
+         "pos": "QB",
+         "nflTeam": "WAS",
+         "opponent": "HOU",
+         "projected": 17.6,
+         "seasonAverage": 16.4,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Bucky Irving",
+         "pos": "RB",
+         "nflTeam": "TB",
+         "opponent": "BAL",
+         "projected": 17.5,
+         "seasonAverage": 17.8
+        },
+        {
+         "name": "Zach Charbonnet",
+         "pos": "RB",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 14.4,
+         "seasonAverage": 11.4
+        }
+       ],
+       "favorableMatchups": [
+        {
+         "name": "Zach Charbonnet",
+         "pos": "RB",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 14.4,
+         "seasonAverage": 11.4,
+         "vsAverage": 3
+        },
+        {
+         "name": "Xavier Restrepo",
+         "pos": "WR",
+         "nflTeam": "TEN",
+         "opponent": "DET",
+         "projected": 6,
+         "seasonAverage": 3,
+         "vsAverage": 3
+        },
+        {
+         "name": "Atlanta Falcons",
+         "pos": "DEF",
+         "nflTeam": "ATL",
+         "opponent": "CLE",
+         "projected": 7.6,
+         "seasonAverage": 5,
+         "vsAverage": 2.6
+        }
+       ],
+       "toughMatchups": [
+        {
+         "name": "Tyler Bass",
+         "pos": "K",
+         "nflTeam": "BUF",
+         "opponent": "GB",
+         "projected": 8,
+         "seasonAverage": 10.9,
+         "vsAverage": -2.9
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [],
+       "coreInjured": [
+        {
+         "name": "Jayden Daniels",
+         "pos": "QB",
+         "nflTeam": "WAS",
+         "opponent": "HOU",
+         "projected": 17.6,
+         "seasonAverage": 16.4,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Matthew Golden",
+         "pos": "WR",
+         "nflTeam": "GB",
+         "opponent": "BUF",
+         "projected": 13.3,
+         "seasonAverage": 14.5,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Ollie Gordon II",
+         "pos": "RB",
+         "nflTeam": "MIA",
+         "opponent": "CHI",
+         "projected": 7.9,
+         "seasonAverage": 9.7,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Jayden Daniels",
+         "pos": "QB",
+         "nflTeam": "WAS",
+         "opponent": "HOU",
+         "projected": 17.6,
+         "seasonAverage": 16.4,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "RB",
+         "name": "Bucky Irving",
+         "pos": "RB",
+         "nflTeam": "TB",
+         "opponent": "BAL",
+         "projected": 17.5,
+         "seasonAverage": 17.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Zach Charbonnet",
+         "pos": "RB",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 14.4,
+         "seasonAverage": 11.4,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Zay Flowers",
+         "pos": "WR",
+         "nflTeam": "BAL",
+         "opponent": "TB",
+         "projected": 13.8,
+         "seasonAverage": 13.3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Matthew Golden",
+         "pos": "WR",
+         "nflTeam": "GB",
+         "opponent": "BUF",
+         "projected": 13.3,
+         "seasonAverage": 14.5,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Xavier Restrepo",
+         "pos": "WR",
+         "nflTeam": "TEN",
+         "opponent": "DET",
+         "projected": 6,
+         "seasonAverage": 3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Tyler Bass",
+         "pos": "K",
+         "nflTeam": "BUF",
+         "opponent": "GB",
+         "projected": 8,
+         "seasonAverage": 10.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Atlanta Falcons",
+         "pos": "DEF",
+         "nflTeam": "ATL",
+         "opponent": "CLE",
+         "projected": 7.6,
+         "seasonAverage": 5,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 5,
+    "roster_id": 16,
+    "team": "SuperKamarioWorld",
+    "manager": "SuperKamarioWorld",
+    "wins": 119,
+    "losses": 76,
+    "pointsFor": 1272.9,
+    "avgPoints": 97.9,
+    "gamesBack": 23,
+    "winsBehind": {
+     "first": 23,
+     "third": 11,
+     "eighth": -21
+    },
+    "teamAbove": {
+     "team": "The Treemeister",
+     "winsAhead": 6,
+     "pointsAhead": 46.4
+    },
+    "teamBelow": {
+     "team": "jcrispino11",
+     "winsBehind": 0,
+     "pointsBehind": 35.4
+    },
+    "odds": {
+     "first": 0,
+     "second": 0.002,
+     "third": 0.026,
+     "top3": 0.027,
+     "playoffs": 1,
+     "avgSeed": 5.3,
+     "projectedWins": 127.7,
+     "expectedPayoutShare": 0.003
+    },
+    "math": {
+     "maxPossibleWins": 134,
+     "goldenJacket": "eliminated",
+     "top3": "alive",
+     "playoffs": "clinched"
+    },
+    "projection": {
+     "finalRank": 5,
+     "finalWins": 128,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 91.8,
+       "leagueRankThisWeek": 7,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Trevor Lawrence",
+         "pos": "QB",
+         "nflTeam": "JAX",
+         "opponent": "PIT",
+         "projected": 17.9,
+         "seasonAverage": 18.6
+        },
+        {
+         "name": "D'Andre Swift",
+         "pos": "RB",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 13.1,
+         "seasonAverage": 15.2,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Nico Collins",
+         "pos": "WR",
+         "nflTeam": "HOU",
+         "opponent": "WAS",
+         "projected": 12.8,
+         "seasonAverage": 12.7
+        }
+       ],
+       "favorableMatchups": [
+        {
+         "name": "Chicago Bears",
+         "pos": "DEF",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 11.4,
+         "seasonAverage": 9,
+         "vsAverage": 2.4
+        }
+       ],
+       "toughMatchups": [
+        {
+         "name": "Bhayshul Tuten",
+         "pos": "RB",
+         "nflTeam": "JAX",
+         "opponent": "PIT",
+         "projected": 9.9,
+         "seasonAverage": 14.5,
+         "vsAverage": -4.6,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "D'Andre Swift",
+         "pos": "RB",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 13.1,
+         "seasonAverage": 15.2,
+         "vsAverage": -2.1,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [
+        {
+         "name": "Trey McBride",
+         "pos": "TE",
+         "nflTeam": "ARI",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 13.1,
+         "onBye": true
+        }
+       ],
+       "coreInjured": [
+        {
+         "name": "D'Andre Swift",
+         "pos": "RB",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 13.1,
+         "seasonAverage": 15.2,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Bhayshul Tuten",
+         "pos": "RB",
+         "nflTeam": "JAX",
+         "opponent": "PIT",
+         "projected": 9.9,
+         "seasonAverage": 14.5,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Trevor Lawrence",
+         "pos": "QB",
+         "nflTeam": "JAX",
+         "opponent": "PIT",
+         "projected": 17.9,
+         "seasonAverage": 18.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "D'Andre Swift",
+         "pos": "RB",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 13.1,
+         "seasonAverage": 15.2,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "FLEX",
+         "name": "Bhayshul Tuten",
+         "pos": "RB",
+         "nflTeam": "JAX",
+         "opponent": "PIT",
+         "projected": 9.9,
+         "seasonAverage": 14.5,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Nico Collins",
+         "pos": "WR",
+         "nflTeam": "HOU",
+         "opponent": "WAS",
+         "projected": 12.8,
+         "seasonAverage": 12.7,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Luther Burden III",
+         "pos": "WR",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 11.5,
+         "seasonAverage": 10.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "DeMario Douglas",
+         "pos": "WR",
+         "nflTeam": "NE",
+         "opponent": "MIN",
+         "projected": 6.5,
+         "seasonAverage": 7.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Will Reichard",
+         "pos": "K",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 8.7,
+         "seasonAverage": 10.1,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Chicago Bears",
+         "pos": "DEF",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 11.4,
+         "seasonAverage": 9,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 6,
+    "roster_id": 15,
+    "team": "jcrispino11",
+    "manager": "jcrispino11",
+    "wins": 119,
+    "losses": 76,
+    "pointsFor": 1237.5,
+    "avgPoints": 95.2,
+    "gamesBack": 23,
+    "winsBehind": {
+     "first": 23,
+     "third": 11,
+     "eighth": -21
+    },
+    "teamAbove": {
+     "team": "SuperKamarioWorld",
+     "winsAhead": 0,
+     "pointsAhead": 35.4
+    },
+    "teamBelow": {
+     "team": "Jalowiecki",
+     "winsBehind": 10,
+     "pointsBehind": -23.6
+    },
+    "odds": {
+     "first": 0,
+     "second": 0.001,
+     "third": 0.013,
+     "top3": 0.013,
+     "playoffs": 1,
+     "avgSeed": 5.4,
+     "projectedWins": 127.3,
+     "expectedPayoutShare": 0.001
+    },
+    "math": {
+     "maxPossibleWins": 134,
+     "goldenJacket": "eliminated",
+     "top3": "alive",
+     "playoffs": "clinched"
+    },
+    "projection": {
+     "finalRank": 7,
+     "finalWins": 120,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 82.7,
+       "leagueRankThisWeek": 14,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Jared Goff",
+         "pos": "QB",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 19.5,
+         "seasonAverage": 18.7
+        },
+        {
+         "name": "Bijan Robinson",
+         "pos": "RB",
+         "nflTeam": "ATL",
+         "opponent": "CLE",
+         "projected": 17.9,
+         "seasonAverage": 18.1
+        },
+        {
+         "name": "Drake London",
+         "pos": "WR",
+         "nflTeam": "ATL",
+         "opponent": "CLE",
+         "projected": 11.8,
+         "seasonAverage": 12.2
+        }
+       ],
+       "favorableMatchups": [],
+       "toughMatchups": [
+        {
+         "name": "Pittsburgh Steelers",
+         "pos": "DEF",
+         "nflTeam": "PIT",
+         "opponent": "JAX",
+         "projected": 5.1,
+         "seasonAverage": 10.3,
+         "vsAverage": -5.2
+        },
+        {
+         "name": "Jason Sanders",
+         "pos": "K",
+         "nflTeam": "NYJ",
+         "opponent": "DEN",
+         "projected": 7.1,
+         "seasonAverage": 10.1,
+         "vsAverage": -3
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [
+        {
+         "name": "Javonte Williams",
+         "pos": "RB",
+         "nflTeam": "DAL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 16.6,
+         "injuryStatus": "Questionable",
+         "onBye": true
+        }
+       ],
+       "coreInjured": [
+        {
+         "name": "Javonte Williams",
+         "pos": "RB",
+         "nflTeam": "DAL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 16.6,
+         "injuryStatus": "Questionable",
+         "onBye": true
+        },
+        {
+         "name": "David Montgomery",
+         "pos": "RB",
+         "nflTeam": "HOU",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 8.5,
+         "injuryStatus": "IR"
+        },
+        {
+         "name": "Brian Robinson Jr.",
+         "pos": "RB",
+         "nflTeam": "ATL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 8.4,
+         "injuryStatus": "IR"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Jared Goff",
+         "pos": "QB",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 19.5,
+         "seasonAverage": 18.7,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Bijan Robinson",
+         "pos": "RB",
+         "nflTeam": "ATL",
+         "opponent": "CLE",
+         "projected": 17.9,
+         "seasonAverage": 18.1,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Jordyn Tyson",
+         "pos": "WR",
+         "nflTeam": "NO",
+         "opponent": "CAR",
+         "projected": 5.2,
+         "seasonAverage": 5.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Drake London",
+         "pos": "WR",
+         "nflTeam": "ATL",
+         "opponent": "CLE",
+         "projected": 11.8,
+         "seasonAverage": 12.2,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Stefon Diggs",
+         "pos": "WR",
+         "nflTeam": "WAS",
+         "opponent": "HOU",
+         "projected": 9.9,
+         "seasonAverage": 10.3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Tre' Harris",
+         "pos": "WR",
+         "nflTeam": "LAC",
+         "opponent": "LV",
+         "projected": 6.2,
+         "seasonAverage": 5.7,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "K",
+         "name": "Jason Sanders",
+         "pos": "K",
+         "nflTeam": "NYJ",
+         "opponent": "DEN",
+         "projected": 7.1,
+         "seasonAverage": 10.1,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Pittsburgh Steelers",
+         "pos": "DEF",
+         "nflTeam": "PIT",
+         "opponent": "JAX",
+         "projected": 5.1,
+         "seasonAverage": 10.3,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 7,
+    "roster_id": 10,
+    "team": "Jalowiecki",
+    "manager": "Jalowiecki",
+    "wins": 109,
+    "losses": 86,
+    "pointsFor": 1261,
+    "avgPoints": 97,
+    "gamesBack": 33,
+    "winsBehind": {
+     "first": 33,
+     "third": 21,
+     "eighth": -11
+    },
+    "teamAbove": {
+     "team": "jcrispino11",
+     "winsAhead": 10,
+     "pointsAhead": -23.6
+    },
+    "teamBelow": {
+     "team": "VinegarStrokes44",
+     "winsBehind": 11,
+     "pointsBehind": 41.1
+    },
+    "odds": {
+     "first": 0,
+     "second": 0,
+     "third": 0,
+     "top3": 0,
+     "playoffs": 0.997,
+     "avgSeed": 6.9,
+     "projectedWins": 117.5,
+     "expectedPayoutShare": 0
+    },
+    "math": {
+     "maxPossibleWins": 124,
+     "goldenJacket": "eliminated",
+     "top3": "eliminated",
+     "playoffs": "alive"
+    },
+    "projection": {
+     "finalRank": 6,
+     "finalWins": 121,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 97,
+       "leagueRankThisWeek": 4,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Bryce Young",
+         "pos": "QB",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 18.2,
+         "seasonAverage": 18.2
+        },
+        {
+         "name": "Christian McCaffrey",
+         "pos": "RB",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 17.1,
+         "seasonAverage": 20.4
+        },
+        {
+         "name": "Ja'Marr Chase",
+         "pos": "WR",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 14.3,
+         "seasonAverage": 16.1
+        }
+       ],
+       "favorableMatchups": [],
+       "toughMatchups": [
+        {
+         "name": "DeVonta Smith",
+         "pos": "WR",
+         "nflTeam": "PHI",
+         "opponent": "IND",
+         "projected": 12.7,
+         "seasonAverage": 16.3,
+         "vsAverage": -3.6,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Christian McCaffrey",
+         "pos": "RB",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 17.1,
+         "seasonAverage": 20.4,
+         "vsAverage": -3.3
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [],
+       "coreInjured": [
+        {
+         "name": "DeVonta Smith",
+         "pos": "WR",
+         "nflTeam": "PHI",
+         "opponent": "IND",
+         "projected": 12.7,
+         "seasonAverage": 16.3,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Bryce Young",
+         "pos": "QB",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 18.2,
+         "seasonAverage": 18.2,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Christian McCaffrey",
+         "pos": "RB",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 17.1,
+         "seasonAverage": 20.4,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Jacory Croskey-Merritt",
+         "pos": "RB",
+         "nflTeam": "WAS",
+         "opponent": "HOU",
+         "projected": 9.2,
+         "seasonAverage": 10.4,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Ja'Marr Chase",
+         "pos": "WR",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 14.3,
+         "seasonAverage": 16.1,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "DeVonta Smith",
+         "pos": "WR",
+         "nflTeam": "PHI",
+         "opponent": "IND",
+         "projected": 12.7,
+         "seasonAverage": 16.3,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Pat Bryant",
+         "pos": "WR",
+         "nflTeam": "DEN",
+         "opponent": "NYJ",
+         "projected": 8.2,
+         "seasonAverage": 9.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Cam Little",
+         "pos": "K",
+         "nflTeam": "JAX",
+         "opponent": "PIT",
+         "projected": 8.9,
+         "seasonAverage": 10.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Cleveland Browns",
+         "pos": "DEF",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 8.4,
+         "seasonAverage": 7.6,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 8,
+    "roster_id": 5,
+    "team": "VinegarStrokes44",
+    "manager": "VinegarStrokes44",
+    "wins": 98,
+    "losses": 97,
+    "pointsFor": 1219.9,
+    "avgPoints": 93.8,
+    "gamesBack": 44,
+    "winsBehind": {
+     "first": 44,
+     "third": 32,
+     "eighth": 0
+    },
+    "teamAbove": {
+     "team": "Jalowiecki",
+     "winsAhead": 11,
+     "pointsAhead": 41.1
+    },
+    "teamBelow": {
+     "team": "Egbuka Matata",
+     "winsBehind": 1,
+     "pointsBehind": 39.8
+    },
+    "odds": {
+     "first": 0,
+     "second": 0,
+     "third": 0,
+     "top3": 0,
+     "playoffs": 0.59,
+     "avgSeed": 8.4,
+     "projectedWins": 106.1,
+     "expectedPayoutShare": 0
+    },
+    "math": {
+     "maxPossibleWins": 113,
+     "goldenJacket": "eliminated",
+     "top3": "eliminated",
+     "playoffs": "alive"
+    },
+    "projection": {
+     "finalRank": 9,
+     "finalWins": 106,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 88.9,
+       "leagueRankThisWeek": 8,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Justin Jefferson",
+         "pos": "WR",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 15.1,
+         "seasonAverage": 13.4
+        },
+        {
+         "name": "Shedeur Sanders",
+         "pos": "QB",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 13.2,
+         "seasonAverage": 8.9
+        },
+        {
+         "name": "Blake Corum",
+         "pos": "RB",
+         "nflTeam": "LAR",
+         "opponent": "SF",
+         "projected": 13.1,
+         "seasonAverage": 12.4
+        }
+       ],
+       "favorableMatchups": [
+        {
+         "name": "Shedeur Sanders",
+         "pos": "QB",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 13.2,
+         "seasonAverage": 8.9,
+         "vsAverage": 4.3
+        }
+       ],
+       "toughMatchups": [],
+       "lineupHoles": [],
+       "coreOnBye": [
+        {
+         "name": "Dak Prescott",
+         "pos": "QB",
+         "nflTeam": "DAL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 21.5,
+         "onBye": true
+        },
+        {
+         "name": "George Pickens",
+         "pos": "WR",
+         "nflTeam": "DAL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 13,
+         "onBye": true
+        }
+       ],
+       "coreInjured": [
+        {
+         "name": "Kyren Williams",
+         "pos": "RB",
+         "nflTeam": "LAR",
+         "opponent": "SF",
+         "projected": 8.4,
+         "seasonAverage": 13.5,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Shedeur Sanders",
+         "pos": "QB",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 13.2,
+         "seasonAverage": 8.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Blake Corum",
+         "pos": "RB",
+         "nflTeam": "LAR",
+         "opponent": "SF",
+         "projected": 13.1,
+         "seasonAverage": 12.4,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Kyle Monangai",
+         "pos": "RB",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 9.8,
+         "seasonAverage": 11.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Justin Jefferson",
+         "pos": "WR",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 15.1,
+         "seasonAverage": 13.4,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Rome Odunze",
+         "pos": "WR",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 11.3,
+         "seasonAverage": 10.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Jalen Coker",
+         "pos": "WR",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 10.5,
+         "seasonAverage": 9.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Trey Smack",
+         "pos": "K",
+         "nflTeam": "GB",
+         "opponent": "BUF",
+         "projected": 8,
+         "seasonAverage": 8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Carolina Panthers",
+         "pos": "DEF",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 7.9,
+         "seasonAverage": 6.3,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 9,
+    "roster_id": 11,
+    "team": "Egbuka Matata",
+    "manager": "mgovoni22",
+    "wins": 97,
+    "losses": 98,
+    "pointsFor": 1180.1,
+    "avgPoints": 90.8,
+    "gamesBack": 45,
+    "winsBehind": {
+     "first": 45,
+     "third": 33,
+     "eighth": 1
+    },
+    "teamAbove": {
+     "team": "VinegarStrokes44",
+     "winsAhead": 1,
+     "pointsAhead": 39.8
+    },
+    "teamBelow": {
+     "team": "Talk Purdy To Me",
+     "winsBehind": 9,
+     "pointsBehind": 50
+    },
+    "odds": {
+     "first": 0,
+     "second": 0,
+     "third": 0,
+     "top3": 0,
+     "playoffs": 0.393,
+     "avgSeed": 8.8,
+     "projectedWins": 104.5,
+     "expectedPayoutShare": 0
+    },
+    "math": {
+     "maxPossibleWins": 112,
+     "goldenJacket": "eliminated",
+     "top3": "eliminated",
+     "playoffs": "alive"
+    },
+    "projection": {
+     "finalRank": 8,
+     "finalWins": 110,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 97.6,
+       "leagueRankThisWeek": 3,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Kenneth Walker III",
+         "pos": "RB",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 21.1,
+         "seasonAverage": 22.3
+        },
+        {
+         "name": "C.J. Stroud",
+         "pos": "QB",
+         "nflTeam": "HOU",
+         "opponent": "WAS",
+         "projected": 19.8,
+         "seasonAverage": 20.5
+        },
+        {
+         "name": "Jameson Williams",
+         "pos": "WR",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 11.4,
+         "seasonAverage": 10.8
+        }
+       ],
+       "favorableMatchups": [
+        {
+         "name": "Woody Marks",
+         "pos": "RB",
+         "nflTeam": "HOU",
+         "opponent": "WAS",
+         "projected": 10.6,
+         "seasonAverage": 7.6,
+         "vsAverage": 3
+        }
+       ],
+       "toughMatchups": [
+        {
+         "name": "Cincinnati Bengals",
+         "pos": "DEF",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 5.6,
+         "seasonAverage": 7.7,
+         "vsAverage": -2.1
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [],
+       "coreInjured": [
+        {
+         "name": "Harold Fannin Jr.",
+         "pos": "TE",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 8.3,
+         "seasonAverage": 9.4,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Dontayvion Wicks",
+         "pos": "WR",
+         "nflTeam": "PHI",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 7.3,
+         "injuryStatus": "IR"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "C.J. Stroud",
+         "pos": "QB",
+         "nflTeam": "HOU",
+         "opponent": "WAS",
+         "projected": 19.8,
+         "seasonAverage": 20.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Kenneth Walker III",
+         "pos": "RB",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 21.1,
+         "seasonAverage": 22.3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Woody Marks",
+         "pos": "RB",
+         "nflTeam": "HOU",
+         "opponent": "WAS",
+         "projected": 10.6,
+         "seasonAverage": 7.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Jameson Williams",
+         "pos": "WR",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 11.4,
+         "seasonAverage": 10.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Chris Olave",
+         "pos": "WR",
+         "nflTeam": "NO",
+         "opponent": "CAR",
+         "projected": 10.6,
+         "seasonAverage": 12.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "T.J. Hockenson",
+         "pos": "TE",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 9.2,
+         "seasonAverage": 9.2,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Spencer Shrader",
+         "pos": "K",
+         "nflTeam": "IND",
+         "opponent": "PHI",
+         "projected": 9.3,
+         "seasonAverage": 10.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Cincinnati Bengals",
+         "pos": "DEF",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 5.6,
+         "seasonAverage": 7.7,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 10,
+    "roster_id": 3,
+    "team": "Talk Purdy To Me",
+    "manager": "xcandrew",
+    "wins": 88,
+    "losses": 107,
+    "pointsFor": 1130.1,
+    "avgPoints": 86.9,
+    "gamesBack": 54,
+    "winsBehind": {
+     "first": 54,
+     "third": 42,
+     "eighth": 10
+    },
+    "teamAbove": {
+     "team": "Egbuka Matata",
+     "winsAhead": 9,
+     "pointsAhead": 50
+    },
+    "teamBelow": {
+     "team": "Sunday Scaries",
+     "winsBehind": 0,
+     "pointsBehind": 2.6
+    },
+    "odds": {
+     "first": 0,
+     "second": 0,
+     "third": 0,
+     "top3": 0,
+     "playoffs": 0.01,
+     "avgSeed": 10.9,
+     "projectedWins": 94.9,
+     "expectedPayoutShare": 0
+    },
+    "math": {
+     "maxPossibleWins": 103,
+     "goldenJacket": "eliminated",
+     "top3": "eliminated",
+     "playoffs": "alive"
+    },
+    "projection": {
+     "finalRank": 11,
+     "finalWins": 91,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 84.7,
+       "leagueRankThisWeek": 13,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Brock Purdy",
+         "pos": "QB",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 19.7,
+         "seasonAverage": 23.6
+        },
+        {
+         "name": "Omarion Hampton",
+         "pos": "RB",
+         "nflTeam": "LAC",
+         "opponent": "LV",
+         "projected": 13,
+         "seasonAverage": 9.4
+        },
+        {
+         "name": "Mike Evans",
+         "pos": "WR",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 12.6,
+         "seasonAverage": 12,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "favorableMatchups": [
+        {
+         "name": "Omarion Hampton",
+         "pos": "RB",
+         "nflTeam": "LAC",
+         "opponent": "LV",
+         "projected": 13,
+         "seasonAverage": 9.4,
+         "vsAverage": 3.6
+        }
+       ],
+       "toughMatchups": [
+        {
+         "name": "Brock Purdy",
+         "pos": "QB",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 19.7,
+         "seasonAverage": 23.6,
+         "vsAverage": -3.9
+        }
+       ],
+       "lineupHoles": [
+        {
+         "slot": "K",
+         "name": "Chad Ryland",
+         "pos": "K",
+         "nflTeam": "ARI",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 8.6,
+         "onBye": true
+        }
+       ],
+       "coreOnBye": [
+        {
+         "name": "Chad Ryland",
+         "pos": "K",
+         "nflTeam": "ARI",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 8.6,
+         "onBye": true
+        }
+       ],
+       "coreInjured": [
+        {
+         "name": "Mike Evans",
+         "pos": "WR",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 12.6,
+         "seasonAverage": 12,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Emanuel Wilson",
+         "pos": "RB",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 5.4,
+         "seasonAverage": 9.2,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "KC Concepcion Jr.",
+         "pos": "WR",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 9,
+         "seasonAverage": 8.7,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Tank Dell",
+         "pos": "WR",
+         "nflTeam": "HOU",
+         "opponent": "WAS",
+         "projected": 5,
+         "seasonAverage": 7.4,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Brock Purdy",
+         "pos": "QB",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 19.7,
+         "seasonAverage": 23.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Omarion Hampton",
+         "pos": "RB",
+         "nflTeam": "LAC",
+         "opponent": "LV",
+         "projected": 13,
+         "seasonAverage": 9.4,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "KC Concepcion Jr.",
+         "pos": "WR",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 9,
+         "seasonAverage": 8.7,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Mike Evans",
+         "pos": "WR",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 12.6,
+         "seasonAverage": 12,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Garrett Wilson",
+         "pos": "WR",
+         "nflTeam": "NYJ",
+         "opponent": "DEN",
+         "projected": 11.4,
+         "seasonAverage": 10.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "George Kittle",
+         "pos": "TE",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 11.3,
+         "seasonAverage": 12.4,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Chad Ryland",
+         "pos": "K",
+         "nflTeam": "ARI",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 8.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "San Francisco 49ers",
+         "pos": "DEF",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 7.7,
+         "seasonAverage": 9,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 11,
+    "roster_id": 9,
+    "team": "Sunday Scaries",
+    "manager": "Jizzo49",
+    "wins": 88,
+    "losses": 107,
+    "pointsFor": 1127.5,
+    "avgPoints": 86.7,
+    "gamesBack": 54,
+    "winsBehind": {
+     "first": 54,
+     "third": 42,
+     "eighth": 10
+    },
+    "teamAbove": {
+     "team": "Talk Purdy To Me",
+     "winsAhead": 0,
+     "pointsAhead": 2.6
+    },
+    "teamBelow": {
+     "team": "mpeerless",
+     "winsBehind": 2,
+     "pointsBehind": -4.5
+    },
+    "odds": {
+     "first": 0,
+     "second": 0,
+     "third": 0,
+     "top3": 0,
+     "playoffs": 0.008,
+     "avgSeed": 10.8,
+     "projectedWins": 94.9,
+     "expectedPayoutShare": 0
+    },
+    "math": {
+     "maxPossibleWins": 103,
+     "goldenJacket": "eliminated",
+     "top3": "eliminated",
+     "playoffs": "alive"
+    },
+    "projection": {
+     "finalRank": 10,
+     "finalWins": 93,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 86.9,
+       "leagueRankThisWeek": 11,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Amon-Ra St. Brown",
+         "pos": "WR",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 17.1,
+         "seasonAverage": 15.9
+        },
+        {
+         "name": "Sam Darnold",
+         "pos": "QB",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 15.2,
+         "seasonAverage": 13.8
+        },
+        {
+         "name": "Jonathan Taylor",
+         "pos": "RB",
+         "nflTeam": "IND",
+         "opponent": "PHI",
+         "projected": 15,
+         "seasonAverage": 15.7
+        }
+       ],
+       "favorableMatchups": [
+        {
+         "name": "Jordan Addison",
+         "pos": "WR",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 8.1,
+         "seasonAverage": 6.1,
+         "vsAverage": 2
+        }
+       ],
+       "toughMatchups": [
+        {
+         "name": "Isaiah Likely",
+         "pos": "TE",
+         "nflTeam": "NYG",
+         "opponent": "SEA",
+         "projected": 9.7,
+         "seasonAverage": 12.6,
+         "vsAverage": -2.9
+        },
+        {
+         "name": "Braelon Allen",
+         "pos": "RB",
+         "nflTeam": "NYJ",
+         "opponent": "DEN",
+         "projected": 7.6,
+         "seasonAverage": 9.8,
+         "vsAverage": -2.2
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "pos": "DEF",
+         "nflTeam": "TB",
+         "opponent": "BAL",
+         "projected": 6.4,
+         "seasonAverage": 8.5,
+         "vsAverage": -2.1
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [],
+       "coreInjured": [],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Sam Darnold",
+         "pos": "QB",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 15.2,
+         "seasonAverage": 13.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Jonathan Taylor",
+         "pos": "RB",
+         "nflTeam": "IND",
+         "opponent": "PHI",
+         "projected": 15,
+         "seasonAverage": 15.7,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Braelon Allen",
+         "pos": "RB",
+         "nflTeam": "NYJ",
+         "opponent": "DEN",
+         "projected": 7.6,
+         "seasonAverage": 9.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Amon-Ra St. Brown",
+         "pos": "WR",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 17.1,
+         "seasonAverage": 15.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Isaiah Likely",
+         "pos": "TE",
+         "nflTeam": "NYG",
+         "opponent": "SEA",
+         "projected": 9.7,
+         "seasonAverage": 12.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Jordan Addison",
+         "pos": "WR",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 8.1,
+         "seasonAverage": 6.1,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Cameron Dicker",
+         "pos": "K",
+         "nflTeam": "LAC",
+         "opponent": "LV",
+         "projected": 7.8,
+         "seasonAverage": 8.2,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Tampa Bay Buccaneers",
+         "pos": "DEF",
+         "nflTeam": "TB",
+         "opponent": "BAL",
+         "projected": 6.4,
+         "seasonAverage": 8.5,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 12,
+    "roster_id": 12,
+    "team": "mpeerless",
+    "manager": "mpeerless",
+    "wins": 86,
+    "losses": 109,
+    "pointsFor": 1132.1,
+    "avgPoints": 87.1,
+    "gamesBack": 56,
+    "winsBehind": {
+     "first": 56,
+     "third": 44,
+     "eighth": 12
+    },
+    "teamAbove": {
+     "team": "Sunday Scaries",
+     "winsAhead": 2,
+     "pointsAhead": -4.5
+    },
+    "teamBelow": {
+     "team": "Drake “Mac Jones” Maye",
+     "winsBehind": 10,
+     "pointsBehind": 75.7
+    },
+    "odds": {
+     "first": 0,
+     "second": 0,
+     "third": 0,
+     "top3": 0,
+     "playoffs": 0.001,
+     "avgSeed": 11.1,
+     "projectedWins": 92.9,
+     "expectedPayoutShare": 0
+    },
+    "math": {
+     "maxPossibleWins": 101,
+     "goldenJacket": "eliminated",
+     "top3": "eliminated",
+     "playoffs": "alive"
+    },
+    "projection": {
+     "finalRank": 12,
+     "finalWins": 90,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 85.4,
+       "leagueRankThisWeek": 12,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Josh Allen",
+         "pos": "QB",
+         "nflTeam": "BUF",
+         "opponent": "GB",
+         "projected": 20.4,
+         "seasonAverage": 22.7
+        },
+        {
+         "name": "Derrick Henry",
+         "pos": "RB",
+         "nflTeam": "BAL",
+         "opponent": "TB",
+         "projected": 13.7,
+         "seasonAverage": 14.9
+        },
+        {
+         "name": "Rashee Rice",
+         "pos": "WR",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 10.6,
+         "seasonAverage": 8.3
+        }
+       ],
+       "favorableMatchups": [
+        {
+         "name": "Rashee Rice",
+         "pos": "WR",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 10.6,
+         "seasonAverage": 8.3,
+         "vsAverage": 2.3
+        }
+       ],
+       "toughMatchups": [
+        {
+         "name": "Josh Allen",
+         "pos": "QB",
+         "nflTeam": "BUF",
+         "opponent": "GB",
+         "projected": 20.4,
+         "seasonAverage": 22.7,
+         "vsAverage": -2.3
+        },
+        {
+         "name": "RJ Harvey",
+         "pos": "RB",
+         "nflTeam": "DEN",
+         "opponent": "NYJ",
+         "projected": 7.8,
+         "seasonAverage": 10,
+         "vsAverage": -2.2
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [],
+       "coreInjured": [
+        {
+         "name": "Dallas Goedert",
+         "pos": "TE",
+         "nflTeam": "PHI",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 7.1,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Josh Allen",
+         "pos": "QB",
+         "nflTeam": "BUF",
+         "opponent": "GB",
+         "projected": 20.4,
+         "seasonAverage": 22.7,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Derrick Henry",
+         "pos": "RB",
+         "nflTeam": "BAL",
+         "opponent": "TB",
+         "projected": 13.7,
+         "seasonAverage": 14.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "RJ Harvey",
+         "pos": "RB",
+         "nflTeam": "DEN",
+         "opponent": "NYJ",
+         "projected": 7.8,
+         "seasonAverage": 10,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Rashee Rice",
+         "pos": "WR",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 10.6,
+         "seasonAverage": 8.3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "DJ Moore",
+         "pos": "WR",
+         "nflTeam": "BUF",
+         "opponent": "GB",
+         "projected": 10.5,
+         "seasonAverage": 9.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Hunter Henry",
+         "pos": "TE",
+         "nflTeam": "NE",
+         "opponent": "MIN",
+         "projected": 6.1,
+         "seasonAverage": 7,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Jason Myers",
+         "pos": "K",
+         "nflTeam": "SEA",
+         "opponent": "NYG",
+         "projected": 8.4,
+         "seasonAverage": 7.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Denver Broncos",
+         "pos": "DEF",
+         "nflTeam": "DEN",
+         "opponent": "NYJ",
+         "projected": 7.9,
+         "seasonAverage": 8.4,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 13,
+    "roster_id": 8,
+    "team": "Drake “Mac Jones” Maye",
+    "manager": "eoberg89",
+    "wins": 76,
+    "losses": 119,
+    "pointsFor": 1056.3,
+    "avgPoints": 81.3,
+    "gamesBack": 66,
+    "winsBehind": {
+     "first": 66,
+     "third": 54,
+     "eighth": 22
+    },
+    "teamAbove": {
+     "team": "mpeerless",
+     "winsAhead": 10,
+     "pointsAhead": 75.7
+    },
+    "teamBelow": {
+     "team": "Cookie Monster",
+     "winsBehind": 9,
+     "pointsBehind": -2.8
+    },
+    "odds": {
+     "first": 0,
+     "second": 0,
+     "third": 0,
+     "top3": 0,
+     "playoffs": 0,
+     "avgSeed": 13,
+     "projectedWins": 82,
+     "expectedPayoutShare": 0
+    },
+    "math": {
+     "maxPossibleWins": 91,
+     "goldenJacket": "eliminated",
+     "top3": "eliminated",
+     "playoffs": "eliminated"
+    },
+    "projection": {
+     "finalRank": 13,
+     "finalWins": 77,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 82.7,
+       "leagueRankThisWeek": 15,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Patrick Mahomes",
+         "pos": "QB",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 19.9,
+         "seasonAverage": 19.1
+        },
+        {
+         "name": "Tony Pollard",
+         "pos": "RB",
+         "nflTeam": "TEN",
+         "opponent": "DET",
+         "projected": 14.5,
+         "seasonAverage": 13.6
+        },
+        {
+         "name": "Travis Kelce",
+         "pos": "TE",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 10.5,
+         "seasonAverage": 10.3
+        }
+       ],
+       "favorableMatchups": [],
+       "toughMatchups": [
+        {
+         "name": "Kansas City Chiefs",
+         "pos": "DEF",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 5.9,
+         "seasonAverage": 8,
+         "vsAverage": -2.1
+        },
+        {
+         "name": "Dominic Zvada",
+         "pos": "K",
+         "nflTeam": "NYG",
+         "opponent": "SEA",
+         "projected": 6.8,
+         "seasonAverage": 8.8,
+         "vsAverage": -2
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [],
+       "coreInjured": [
+        {
+         "name": "Drake Maye",
+         "pos": "QB",
+         "nflTeam": "NE",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 19.3,
+         "injuryStatus": "Out"
+        },
+        {
+         "name": "Cam Skattebo",
+         "pos": "RB",
+         "nflTeam": "NYG",
+         "opponent": "SEA",
+         "projected": 7.4,
+         "seasonAverage": 10.2,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Patrick Mahomes",
+         "pos": "QB",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 19.9,
+         "seasonAverage": 19.1,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Tony Pollard",
+         "pos": "RB",
+         "nflTeam": "TEN",
+         "opponent": "DET",
+         "projected": 14.5,
+         "seasonAverage": 13.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Aaron Jones Sr.",
+         "pos": "RB",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 9.5,
+         "seasonAverage": 10.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Travis Kelce",
+         "pos": "TE",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 10.5,
+         "seasonAverage": 10.3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Tre Tucker",
+         "pos": "WR",
+         "nflTeam": "LV",
+         "opponent": "LAC",
+         "projected": 8.1,
+         "seasonAverage": 8.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Dalton Kincaid",
+         "pos": "TE",
+         "nflTeam": "BUF",
+         "opponent": "GB",
+         "projected": 7.5,
+         "seasonAverage": 8.3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Dominic Zvada",
+         "pos": "K",
+         "nflTeam": "NYG",
+         "opponent": "SEA",
+         "projected": 6.8,
+         "seasonAverage": 8.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Kansas City Chiefs",
+         "pos": "DEF",
+         "nflTeam": "KC",
+         "opponent": "CIN",
+         "projected": 5.9,
+         "seasonAverage": 8,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 14,
+    "roster_id": 2,
+    "team": "Cookie Monster",
+    "manager": "whatsdamatowithyou",
+    "wins": 67,
+    "losses": 128,
+    "pointsFor": 1059.2,
+    "avgPoints": 81.5,
+    "gamesBack": 75,
+    "winsBehind": {
+     "first": 75,
+     "third": 63,
+     "eighth": 31
+    },
+    "teamAbove": {
+     "team": "Drake “Mac Jones” Maye",
+     "winsAhead": 9,
+     "pointsAhead": -2.8
+    },
+    "teamBelow": {
+     "team": "Ninerninersix",
+     "winsBehind": 12,
+     "pointsBehind": 77.2
+    },
+    "odds": {
+     "first": 0,
+     "second": 0,
+     "third": 0,
+     "top3": 0,
+     "playoffs": 0,
+     "avgSeed": 13.9,
+     "projectedWins": 73,
+     "expectedPayoutShare": 0
+    },
+    "math": {
+     "maxPossibleWins": 82,
+     "goldenJacket": "eliminated",
+     "top3": "eliminated",
+     "playoffs": "eliminated"
+    },
+    "projection": {
+     "finalRank": 14,
+     "finalWins": 73,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 87.5,
+       "leagueRankThisWeek": 10,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Cam Ward",
+         "pos": "QB",
+         "nflTeam": "TEN",
+         "opponent": "DET",
+         "projected": 16.7,
+         "seasonAverage": 16.5
+        },
+        {
+         "name": "James Cook III",
+         "pos": "RB",
+         "nflTeam": "BUF",
+         "opponent": "GB",
+         "projected": 16.2,
+         "seasonAverage": 17.7
+        },
+        {
+         "name": "Jonah Coleman",
+         "pos": "RB",
+         "nflTeam": "DEN",
+         "opponent": "NYJ",
+         "projected": 12.7,
+         "seasonAverage": 14.5
+        }
+       ],
+       "favorableMatchups": [
+        {
+         "name": "Ladd McConkey",
+         "pos": "WR",
+         "nflTeam": "LAC",
+         "opponent": "LV",
+         "projected": 11.3,
+         "seasonAverage": 8.9,
+         "vsAverage": 2.4
+        }
+       ],
+       "toughMatchups": [
+        {
+         "name": "Deebo Samuel Sr.",
+         "pos": "WR",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 7.5,
+         "seasonAverage": 12.1,
+         "vsAverage": -4.6,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [],
+       "coreInjured": [
+        {
+         "name": "Deebo Samuel Sr.",
+         "pos": "WR",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 7.5,
+         "seasonAverage": 12.1,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Cam Ward",
+         "pos": "QB",
+         "nflTeam": "TEN",
+         "opponent": "DET",
+         "projected": 16.7,
+         "seasonAverage": 16.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "James Cook III",
+         "pos": "RB",
+         "nflTeam": "BUF",
+         "opponent": "GB",
+         "projected": 16.2,
+         "seasonAverage": 17.7,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Jonah Coleman",
+         "pos": "RB",
+         "nflTeam": "DEN",
+         "opponent": "NYJ",
+         "projected": 12.7,
+         "seasonAverage": 14.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Ladd McConkey",
+         "pos": "WR",
+         "nflTeam": "LAC",
+         "opponent": "LV",
+         "projected": 11.3,
+         "seasonAverage": 8.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Tyler Warren",
+         "pos": "TE",
+         "nflTeam": "IND",
+         "opponent": "PHI",
+         "projected": 8.2,
+         "seasonAverage": 7.9,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Deebo Samuel Sr.",
+         "pos": "WR",
+         "nflTeam": "SF",
+         "opponent": "LAR",
+         "projected": 7.5,
+         "seasonAverage": 12.1,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "K",
+         "name": "Cairo Santos",
+         "pos": "K",
+         "nflTeam": "CHI",
+         "opponent": "MIA",
+         "projected": 8.3,
+         "seasonAverage": 8.6,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Detroit Lions",
+         "pos": "DEF",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 6.6,
+         "seasonAverage": 6.8,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 15,
+    "roster_id": 13,
+    "team": "Ninerninersix",
+    "manager": "Ninerninersix",
+    "wins": 55,
+    "losses": 140,
+    "pointsFor": 982,
+    "avgPoints": 75.5,
+    "gamesBack": 87,
+    "winsBehind": {
+     "first": 87,
+     "third": 75,
+     "eighth": 43
+    },
+    "teamAbove": {
+     "team": "Cookie Monster",
+     "winsAhead": 12,
+     "pointsAhead": 77.2
+    },
+    "teamBelow": {
+     "team": "Brock’s Love Hall",
+     "winsBehind": 25,
+     "pointsBehind": 120.4
+    },
+    "odds": {
+     "first": 0,
+     "second": 0,
+     "third": 0,
+     "top3": 0,
+     "playoffs": 0,
+     "avgSeed": 15,
+     "projectedWins": 60.1,
+     "expectedPayoutShare": 0
+    },
+    "math": {
+     "maxPossibleWins": 70,
+     "goldenJacket": "eliminated",
+     "top3": "eliminated",
+     "playoffs": "eliminated"
+    },
+    "projection": {
+     "finalRank": 15,
+     "finalWins": 62,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 88.1,
+       "leagueRankThisWeek": 9,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Fernando Mendoza",
+         "pos": "QB",
+         "nflTeam": "LV",
+         "opponent": "LAC",
+         "projected": 18.1,
+         "seasonAverage": 13
+        },
+        {
+         "name": "Saquon Barkley",
+         "pos": "RB",
+         "nflTeam": "PHI",
+         "opponent": "IND",
+         "projected": 12.5,
+         "seasonAverage": 9.3
+        },
+        {
+         "name": "Tetairoa McMillan",
+         "pos": "WR",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 12.3,
+         "seasonAverage": 12.8
+        }
+       ],
+       "favorableMatchups": [
+        {
+         "name": "Fernando Mendoza",
+         "pos": "QB",
+         "nflTeam": "LV",
+         "opponent": "LAC",
+         "projected": 18.1,
+         "seasonAverage": 13,
+         "vsAverage": 5.1
+        },
+        {
+         "name": "Konata Mumpfield",
+         "pos": "WR",
+         "nflTeam": "LAR",
+         "opponent": "SF",
+         "projected": 7.6,
+         "seasonAverage": 4.3,
+         "vsAverage": 3.3
+        },
+        {
+         "name": "Saquon Barkley",
+         "pos": "RB",
+         "nflTeam": "PHI",
+         "opponent": "IND",
+         "projected": 12.5,
+         "seasonAverage": 9.3,
+         "vsAverage": 3.2
+        }
+       ],
+       "toughMatchups": [
+        {
+         "name": "Minnesota Vikings",
+         "pos": "DEF",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 8.3,
+         "seasonAverage": 11,
+         "vsAverage": -2.7
+        }
+       ],
+       "lineupHoles": [],
+       "coreOnBye": [
+        {
+         "name": "Tyler Allgeier",
+         "pos": "RB",
+         "nflTeam": "ARI",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 9.3,
+         "onBye": true
+        }
+       ],
+       "coreInjured": [
+        {
+         "name": "Quinshon Judkins",
+         "pos": "RB",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 10.4,
+         "seasonAverage": 10.2,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Fernando Mendoza",
+         "pos": "QB",
+         "nflTeam": "LV",
+         "opponent": "LAC",
+         "projected": 18.1,
+         "seasonAverage": 13,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Saquon Barkley",
+         "pos": "RB",
+         "nflTeam": "PHI",
+         "opponent": "IND",
+         "projected": 12.5,
+         "seasonAverage": 9.3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Quinshon Judkins",
+         "pos": "RB",
+         "nflTeam": "CLE",
+         "opponent": "ATL",
+         "projected": 10.4,
+         "seasonAverage": 10.2,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Tetairoa McMillan",
+         "pos": "WR",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 12.3,
+         "seasonAverage": 12.8,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Sam LaPorta",
+         "pos": "TE",
+         "nflTeam": "DET",
+         "opponent": "TEN",
+         "projected": 9.9,
+         "seasonAverage": 8.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Konata Mumpfield",
+         "pos": "WR",
+         "nflTeam": "LAR",
+         "opponent": "SF",
+         "projected": 7.6,
+         "seasonAverage": 4.3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "K",
+         "name": "Ka'imi Fairbairn",
+         "pos": "K",
+         "nflTeam": "HOU",
+         "opponent": "WAS",
+         "projected": 9,
+         "seasonAverage": 10.4,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Minnesota Vikings",
+         "pos": "DEF",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 8.3,
+         "seasonAverage": 11,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "rank": 16,
+    "roster_id": 14,
+    "team": "Brock’s Love Hall",
+    "manager": "yurek",
+    "wins": 30,
+    "losses": 165,
+    "pointsFor": 861.6,
+    "avgPoints": 66.3,
+    "gamesBack": 112,
+    "winsBehind": {
+     "first": 112,
+     "third": 100,
+     "eighth": 68
+    },
+    "teamAbove": {
+     "team": "Ninerninersix",
+     "winsAhead": 25,
+     "pointsAhead": 120.4
+    },
+    "teamBelow": null,
+    "odds": {
+     "first": 0,
+     "second": 0,
+     "third": 0,
+     "top3": 0,
+     "playoffs": 0,
+     "avgSeed": 16,
+     "projectedWins": 33.9,
+     "expectedPayoutShare": 0
+    },
+    "math": {
+     "maxPossibleWins": 45,
+     "goldenJacket": "eliminated",
+     "top3": "eliminated",
+     "playoffs": "eliminated"
+    },
+    "projection": {
+     "finalRank": 16,
+     "finalWins": 30,
+     "weeks": [
+      {
+       "week": 14,
+       "projectedPoints": 72.3,
+       "leagueRankThisWeek": 16,
+       "emptySlots": [],
+       "keyPlayers": [
+        {
+         "name": "Kirk Cousins",
+         "pos": "QB",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 17.5,
+         "seasonAverage": 18.3
+        },
+        {
+         "name": "Brock Bowers",
+         "pos": "TE",
+         "nflTeam": "LV",
+         "opponent": "LAC",
+         "projected": 15.2,
+         "seasonAverage": 15.6,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Breece Hall",
+         "pos": "RB",
+         "nflTeam": "NYJ",
+         "opponent": "DEN",
+         "projected": 10.2,
+         "seasonAverage": 11.5
+        }
+       ],
+       "favorableMatchups": [],
+       "toughMatchups": [],
+       "lineupHoles": [
+        {
+         "slot": "DEF",
+         "name": "Dallas Cowboys",
+         "pos": "DEF",
+         "nflTeam": "DAL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 3.9,
+         "onBye": true
+        }
+       ],
+       "coreOnBye": [
+        {
+         "name": "Jeremiyah Love",
+         "pos": "RB",
+         "nflTeam": "ARI",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 8,
+         "injuryStatus": "IR",
+         "onBye": true
+        }
+       ],
+       "coreInjured": [
+        {
+         "name": "Lamar Jackson",
+         "pos": "QB",
+         "nflTeam": "BAL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 16,
+         "injuryStatus": "IR"
+        },
+        {
+         "name": "Brock Bowers",
+         "pos": "TE",
+         "nflTeam": "LV",
+         "opponent": "LAC",
+         "projected": 15.2,
+         "seasonAverage": 15.6,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "name": "Jeremiyah Love",
+         "pos": "RB",
+         "nflTeam": "ARI",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 8,
+         "injuryStatus": "IR",
+         "onBye": true
+        },
+        {
+         "name": "Darren Waller",
+         "pos": "TE",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 6.7,
+         "seasonAverage": 7.3,
+         "injuryStatus": "Questionable"
+        }
+       ],
+       "starters": [
+        {
+         "slot": "QB",
+         "name": "Kirk Cousins",
+         "pos": "QB",
+         "nflTeam": "MIN",
+         "opponent": "NE",
+         "projected": 17.5,
+         "seasonAverage": 18.3,
+         "injuryStatus": null
+        },
+        {
+         "slot": "RB",
+         "name": "Breece Hall",
+         "pos": "RB",
+         "nflTeam": "NYJ",
+         "opponent": "DEN",
+         "projected": 10.2,
+         "seasonAverage": 11.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "FLEX",
+         "name": "Mike Gesicki",
+         "pos": "TE",
+         "nflTeam": "CIN",
+         "opponent": "KC",
+         "projected": 6.3,
+         "seasonAverage": 7.1,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Brock Bowers",
+         "pos": "TE",
+         "nflTeam": "LV",
+         "opponent": "LAC",
+         "projected": 15.2,
+         "seasonAverage": 15.6,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Jaylen Waddle",
+         "pos": "WR",
+         "nflTeam": "DEN",
+         "opponent": "NYJ",
+         "projected": 8.6,
+         "seasonAverage": 7.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "REC_FLEX",
+         "name": "Darren Waller",
+         "pos": "TE",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 6.7,
+         "seasonAverage": 7.3,
+         "injuryStatus": "Questionable"
+        },
+        {
+         "slot": "K",
+         "name": "Ryan Fitzgerald",
+         "pos": "K",
+         "nflTeam": "CAR",
+         "opponent": "NO",
+         "projected": 7.8,
+         "seasonAverage": 7.5,
+         "injuryStatus": null
+        },
+        {
+         "slot": "DEF",
+         "name": "Dallas Cowboys",
+         "pos": "DEF",
+         "nflTeam": "DAL",
+         "opponent": null,
+         "projected": 0,
+         "seasonAverage": 3.9,
+         "injuryStatus": null
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "moneyRaceTeams": [
+   "Brozerker",
+   "Tucker Kraft Foods",
+   "Scissor Me Timbers",
+   "The Treemeister",
+   "SuperKamarioWorld",
+   "jcrispino11"
+  ],
+  "bubbleTeams": [
+   "Jalowiecki",
+   "VinegarStrokes44",
+   "Egbuka Matata",
+   "Talk Purdy To Me",
+   "Sunday Scaries"
+  ],
+  "shakyTop6": [],
+  "eliminated": [
+   "Drake “Mac Jones” Maye",
+   "Cookie Monster",
+   "Ninerninersix",
+   "Brock’s Love Hall"
+  ],
+  "lastWeek": {
+   "week": 13,
+   "previousReport": "2026-week13-playoff-race",
+   "teams": [
+    {
+     "team": "Brozerker",
+     "manager": "Brozerker",
+     "projected": 104.5,
+     "projectedRank": 1,
+     "scored": 109.4,
+     "wins": 13,
+     "losses": 2,
+     "rankBefore": 1,
+     "rankNow": 1,
+     "playoffsBefore": 1,
+     "playoffsNow": 1,
+     "playoffsNowStatus": "clinched",
+     "top3Before": 0.923,
+     "top3Now": 1,
+     "firstBefore": 0.548,
+     "firstNow": 0.952,
+     "starters": [
+      [
+       "Tommy DeVito",
+       21.7
+      ],
+      [
+       "Chase Brown",
+       8.3
+      ],
+      [
+       "Jaylen Warren",
+       10.2
+      ],
+      [
+       "Christian Watson",
+       18.3
+      ],
+      [
+       "Jaxon Smith-Njigba",
+       4.2
+      ],
+      [
+       "Carnell Tate",
+       27.7
+      ],
+      [
+       "Jake Bates",
+       7.0
+      ],
+      [
+       "SEA",
+       12.0
+      ]
+     ],
+     "topBench": [
+      [
+       "Jerry Jeudy",
+       8.2
+      ],
+      [
+       "Tyler Shough",
+       0.0
+      ],
+      [
+       "Mike Washington Jr.",
+       0.0
+      ]
+     ],
+     "race": "money",
+     "top3NowStatus": "clinched"
+    },
+    {
+     "team": "Tucker Kraft Foods",
+     "manager": "Butch19735",
+     "projected": 91.1,
+     "projectedRank": 8,
+     "scored": 70.0,
+     "wins": 5,
+     "losses": 10,
+     "rankBefore": 2,
+     "rankNow": 2,
+     "playoffsBefore": 1,
+     "playoffsNow": 1,
+     "playoffsNowStatus": "clinched",
+     "top3Before": 0.846,
+     "top3Now": 0.821,
+     "firstBefore": 0.325,
+     "firstNow": 0.031,
+     "starters": [
+      [
+       "Joe Burrow",
+       11.2
+      ],
+      [
+       "Jahmyr Gibbs",
+       21.0
+      ],
+      [
+       "Devin Singletary",
+       10.2
+      ],
+      [
+       "Tucker Kraft",
+       2.7
+      ],
+      [
+       "Denzel Boston",
+       2.4
+      ],
+      [
+       "Khalil Shakir",
+       17.5
+      ],
+      [
+       "Evan McPherson",
+       4.0
+      ],
+      [
+       "JAX",
+       1.0
+      ]
+     ],
+     "topBench": [
+      [
+       "Chris Bell",
+       9.4
+      ],
+      [
+       "Caleb Douglas",
+       9.0
+      ],
+      [
+       "Roman Wilson",
+       3.6
+      ]
+     ],
+     "race": "money",
+     "top3NowStatus": "alive"
+    },
+    {
+     "team": "Scissor Me Timbers",
+     "manager": "cannatac",
+     "projected": 96.9,
+     "projectedRank": 5,
+     "scored": 85.5,
+     "wins": 9,
+     "losses": 6,
+     "rankBefore": 3,
+     "rankNow": 3,
+     "playoffsBefore": 1,
+     "playoffsNow": 1,
+     "playoffsNowStatus": "clinched",
+     "top3Before": 0.562,
+     "top3Now": 0.757,
+     "firstBefore": 0.09,
+     "firstNow": 0.016,
+     "starters": [
+      [
+       "Caleb Williams",
+       21.2
+      ],
+      [
+       "Chuba Hubbard",
+       11.2
+      ],
+      [
+       "Josh Jacobs",
+       9.2
+      ],
+      [
+       "Malik Nabers",
+       3.7
+      ],
+      [
+       "Jakobi Meyers",
+       12.8
+      ],
+      [
+       "CeeDee Lamb",
+       18.4
+      ],
+      [
+       "Brandon Aubrey",
+       4.0
+      ],
+      [
+       "LAR",
+       5.0
+      ]
+     ],
+     "topBench": [
+      [
+       "Travis Etienne Jr.",
+       12.9
+      ],
+      [
+       "Elic Ayomanor",
+       9.4
+      ],
+      [
+       "Xavier Worthy",
+       7.0
+      ]
+     ],
+     "race": "money",
+     "top3NowStatus": "alive"
+    },
+    {
+     "team": "The Treemeister",
+     "manager": "mburrill",
+     "projected": 97,
+     "projectedRank": 4,
+     "scored": 96.9,
+     "wins": 10,
+     "losses": 5,
+     "rankBefore": 5,
+     "rankNow": 4,
+     "playoffsBefore": 1,
+     "playoffsNow": 1,
+     "playoffsNowStatus": "clinched",
+     "top3Before": 0.248,
+     "top3Now": 0.381,
+     "firstBefore": 0.013,
+     "firstNow": 0,
+     "starters": [
+      [
+       "Joe Milton",
+       11.8
+      ],
+      [
+       "Bucky Irving",
+       19.3
+      ],
+      [
+       "Zach Charbonnet",
+       25.5
+      ],
+      [
+       "Matthew Golden",
+       22.6
+      ],
+      [
+       "Chig Okonkwo",
+       2.2
+      ],
+      [
+       "Josh Cameron",
+       2.5
+      ],
+      [
+       "Tyler Bass",
+       7.0
+      ],
+      [
+       "BUF",
+       6.0
+      ]
+     ],
+     "topBench": [
+      [
+       "Rhamondre Stevenson",
+       13.6
+      ],
+      [
+       "Sione Vaki",
+       5.9
+      ],
+      [
+       "Ollie Gordon II",
+       4.6
+      ]
+     ],
+     "race": "money",
+     "top3NowStatus": "alive"
+    },
+    {
+     "team": "SuperKamarioWorld",
+     "manager": "SuperKamarioWorld",
+     "projected": 99.8,
+     "projectedRank": 2,
+     "scored": 59.7,
+     "wins": 2,
+     "losses": 13,
+     "rankBefore": 4,
+     "rankNow": 5,
+     "playoffsBefore": 1,
+     "playoffsNow": 1,
+     "playoffsNowStatus": "clinched",
+     "top3Before": 0.328,
+     "top3Now": 0.027,
+     "firstBefore": 0.022,
+     "firstNow": 0,
+     "starters": [
+      [
+       "Trevor Lawrence",
+       13.6
+      ],
+      [
+       "D'Andre Swift",
+       3.5
+      ],
+      [
+       "Chris Rodriguez Jr.",
+       2.7
+      ],
+      [
+       "Trey McBride",
+       11.9
+      ],
+      [
+       "Luther Burden III",
+       6.0
+      ],
+      [
+       "Nico Collins",
+       3.0
+      ],
+      [
+       "Will Reichard",
+       13.0
+      ],
+      [
+       "HOU",
+       6.0
+      ]
+     ],
+     "topBench": [
+      [
+       "CHI",
+       14.0
+      ],
+      [
+       "DeMario Douglas",
+       10.1
+      ],
+      [
+       "Makai Lemon",
+       3.6
+      ]
+     ],
+     "race": "money",
+     "top3NowStatus": "alive"
+    },
+    {
+     "team": "jcrispino11",
+     "manager": "jcrispino11",
+     "projected": 99.6,
+     "projectedRank": 3,
+     "scored": 71.7,
+     "wins": 6,
+     "losses": 9,
+     "rankBefore": 6,
+     "rankNow": 6,
+     "playoffsBefore": 1,
+     "playoffsNow": 1,
+     "playoffsNowStatus": "clinched",
+     "top3Before": 0.094,
+     "top3Now": 0.013,
+     "firstBefore": 0.003,
+     "firstNow": 0,
+     "starters": [
+      [
+       "Jared Goff",
+       15.3
+      ],
+      [
+       "Bijan Robinson",
+       12.2
+      ],
+      [
+       "Javonte Williams",
+       6.1
+      ],
+      [
+       "Drake London",
+       18.8
+      ],
+      [
+       "Jordyn Tyson",
+       4.8
+      ],
+      [
+       "Stefon Diggs",
+       4.5
+      ],
+      [
+       "Brandon McManus",
+       3.0
+      ],
+      [
+       "PIT",
+       7.0
+      ]
+     ],
+     "topBench": [
+      [
+       "David Montgomery",
+       5.9
+      ],
+      [
+       "Greg Dulcich",
+       3.0
+      ],
+      [
+       "Tre' Harris",
+       1.9
+      ]
+     ],
+     "race": "money",
+     "top3NowStatus": "alive"
+    },
+    {
+     "team": "Jalowiecki",
+     "manager": "Jalowiecki",
+     "projected": 96.5,
+     "projectedRank": 6,
+     "scored": 134.8,
+     "wins": 15,
+     "losses": 0,
+     "rankBefore": 7,
+     "rankNow": 7,
+     "playoffsBefore": 0.841,
+     "playoffsNow": 0.997,
+     "playoffsNowStatus": "alive",
+     "top3Before": 0,
+     "top3Now": 0,
+     "firstBefore": 0,
+     "firstNow": 0,
+     "starters": [
+      [
+       "Bo Nix",
+       22.4
+      ],
+      [
+       "Christian McCaffrey",
+       22.3
+      ],
+      [
+       "Jacory Croskey-Merritt",
+       11.4
+      ],
+      [
+       "Ja'Marr Chase",
+       23.2
+      ],
+      [
+       "DeVonta Smith",
+       14.0
+      ],
+      [
+       "Pat Bryant",
+       27.5
+      ],
+      [
+       "Cam Little",
+       2.0
+      ],
+      [
+       "PHI",
+       12.0
+      ]
+     ],
+     "topBench": [
+      [
+       "Bryce Young",
+       20.2
+      ],
+      [
+       "Tyler Higbee",
+       4.3
+      ],
+      [
+       "Romeo Doubs",
+       3.4
+      ]
+     ],
+     "race": "playoffs",
+     "top3NowStatus": "eliminated"
+    },
+    {
+     "team": "VinegarStrokes44",
+     "manager": "VinegarStrokes44",
+     "projected": 92.5,
+     "projectedRank": 7,
+     "scored": 118.4,
+     "wins": 14,
+     "losses": 1,
+     "rankBefore": 10,
+     "rankNow": 8,
+     "playoffsBefore": 0.266,
+     "playoffsNow": 0.59,
+     "playoffsNowStatus": "alive",
+     "top3Before": 0,
+     "top3Now": 0,
+     "firstBefore": 0,
+     "firstNow": 0,
+     "starters": [
+      [
+       "Dak Prescott",
+       9.8
+      ],
+      [
+       "Blake Corum",
+       12.0
+      ],
+      [
+       "Kyren Williams",
+       2.0
+      ],
+      [
+       "George Pickens",
+       3.8
+      ],
+      [
+       "Rome Odunze",
+       27.4
+      ],
+      [
+       "Justin Jefferson",
+       34.4
+      ],
+      [
+       "Trey Smack",
+       18.0
+      ],
+      [
+       "GB",
+       11.0
+      ]
+     ],
+     "topBench": [
+      [
+       "Keenan Allen",
+       19.4
+      ],
+      [
+       "Kyle Monangai",
+       7.3
+      ],
+      [
+       "Justin Herbert",
+       7.0
+      ]
+     ],
+     "race": "playoffs",
+     "top3NowStatus": "eliminated"
+    },
+    {
+     "team": "Egbuka Matata",
+     "manager": "mgovoni22",
+     "projected": 85,
+     "projectedRank": 12,
+     "scored": 82.0,
+     "wins": 7,
+     "losses": 8,
+     "rankBefore": 8,
+     "rankNow": 9,
+     "playoffsBefore": 0.609,
+     "playoffsNow": 0.393,
+     "playoffsNowStatus": "alive",
+     "top3Before": 0,
+     "top3Now": 0,
+     "firstBefore": 0,
+     "firstNow": 0,
+     "starters": [
+      [
+       "Jordan Love",
+       24.8
+      ],
+      [
+       "Kenneth Walker III",
+       17.5
+      ],
+      [
+       "T.J. Hockenson",
+       8.8
+      ],
+      [
+       "Chris Olave",
+       1.4
+      ],
+      [
+       "Harold Fannin Jr.",
+       8.6
+      ],
+      [
+       "Jameson Williams",
+       2.9
+      ],
+      [
+       "Wil Lutz",
+       14.0
+      ],
+      [
+       "CIN",
+       4.0
+      ]
+     ],
+     "topBench": [
+      [
+       "C.J. Stroud",
+       12.8
+      ],
+      [
+       "Emeka Egbuka",
+       8.2
+      ],
+      [
+       "Woody Marks",
+       6.9
+      ]
+     ],
+     "race": "playoffs",
+     "top3NowStatus": "eliminated"
+    },
+    {
+     "team": "Talk Purdy To Me",
+     "manager": "xcandrew",
+     "projected": 87.1,
+     "projectedRank": 11,
+     "scored": 104.4,
+     "wins": 12,
+     "losses": 3,
+     "rankBefore": 12,
+     "rankNow": 10,
+     "playoffsBefore": 0.017,
+     "playoffsNow": 0.01,
+     "playoffsNowStatus": "alive",
+     "top3Before": 0,
+     "top3Now": 0,
+     "firstBefore": 0,
+     "firstNow": 0,
+     "starters": [
+      [
+       "Brock Purdy",
+       29.3
+      ],
+      [
+       "Omarion Hampton",
+       4.9
+      ],
+      [
+       "George Kittle",
+       13.3
+      ],
+      [
+       "Josh Downs",
+       12.6
+      ],
+      [
+       "Mike Evans",
+       7.4
+      ],
+      [
+       "KC Concepcion Jr.",
+       15.9
+      ],
+      [
+       "Chad Ryland",
+       16.0
+      ],
+      [
+       "SF",
+       5.0
+      ]
+     ],
+     "topBench": [
+      [
+       "Emanuel Wilson",
+       10.7
+      ],
+      [
+       "Kyle Pitts Sr.",
+       5.9
+      ],
+      [
+       "Tank Dell",
+       4.5
+      ]
+     ],
+     "race": "playoffs",
+     "top3NowStatus": "eliminated"
+    },
+    {
+     "team": "Sunday Scaries",
+     "manager": "Jizzo49",
+     "projected": 89,
+     "projectedRank": 10,
+     "scored": 64.5,
+     "wins": 3,
+     "losses": 12,
+     "rankBefore": 9,
+     "rankNow": 11,
+     "playoffsBefore": 0.224,
+     "playoffsNow": 0.008,
+     "playoffsNowStatus": "alive",
+     "top3Before": 0,
+     "top3Now": 0,
+     "firstBefore": 0,
+     "firstNow": 0,
+     "starters": [
+      [
+       "Sam Darnold",
+       6.3
+      ],
+      [
+       "Samaje Perine",
+       5.7
+      ],
+      [
+       "Rico Dowdle",
+       -0.2
+      ],
+      [
+       "Isaiah Likely",
+       15.2
+      ],
+      [
+       "Malachi Fields",
+       3.4
+      ],
+      [
+       "Amon-Ra St. Brown",
+       9.1
+      ],
+      [
+       "Cameron Dicker",
+       15.0
+      ],
+      [
+       "TB",
+       10.0
+      ]
+     ],
+     "topBench": [
+      [
+       "Baker Mayfield",
+       20.4
+      ],
+      [
+       "DK Metcalf",
+       7.9
+      ],
+      [
+       "Jordan Addison",
+       4.1
+      ]
+     ],
+     "race": "playoffs",
+     "top3NowStatus": "eliminated"
+    },
+    {
+     "team": "mpeerless",
+     "manager": "mpeerless",
+     "projected": 84.5,
+     "projectedRank": 13,
+     "scored": 85.3,
+     "wins": 8,
+     "losses": 7,
+     "rankBefore": 11,
+     "rankNow": 12,
+     "playoffsBefore": 0.035,
+     "playoffsNow": 0.001,
+     "playoffsNowStatus": "alive",
+     "top3Before": 0,
+     "top3Now": 0,
+     "firstBefore": 0,
+     "firstNow": 0,
+     "starters": [
+      [
+       "Josh Allen",
+       22.7
+      ],
+      [
+       "RJ Harvey",
+       15.1
+      ],
+      [
+       "Emmett Johnson",
+       4.5
+      ],
+      [
+       "Rashee Rice",
+       7.2
+      ],
+      [
+       "DJ Moore",
+       5.5
+      ],
+      [
+       "Hunter Henry",
+       10.3
+      ],
+      [
+       "Jason Myers",
+       12.0
+      ],
+      [
+       "DEN",
+       8.0
+      ]
+     ],
+     "topBench": [
+      [
+       "Tai Felton",
+       7.0
+      ],
+      [
+       "Ted Hurst III",
+       4.7
+      ],
+      [
+       "Michael Pittman Jr.",
+       3.9
+      ]
+     ],
+     "race": "playoffs",
+     "top3NowStatus": "eliminated"
+    },
+    {
+     "team": "Drake “Mac Jones” Maye",
+     "manager": "eoberg89",
+     "projected": 78.8,
+     "projectedRank": 15,
+     "scored": 54.4,
+     "wins": 1,
+     "losses": 14,
+     "rankBefore": 13,
+     "rankNow": 13,
+     "playoffsBefore": 0.008,
+     "playoffsNow": 0,
+     "playoffsNowStatus": "eliminated",
+     "top3Before": 0,
+     "top3Now": 0,
+     "firstBefore": 0,
+     "firstNow": 0,
+     "starters": [
+      [
+       "Patrick Mahomes",
+       15.2
+      ],
+      [
+       "Cam Skattebo",
+       0.0
+      ],
+      [
+       "Tony Pollard",
+       11.2
+      ],
+      [
+       "Travis Kelce",
+       4.9
+      ],
+      [
+       "Brian Thomas Jr.",
+       0.0
+      ],
+      [
+       "Dalton Kincaid",
+       12.1
+      ],
+      [
+       "Dominic Zvada",
+       4.0
+      ],
+      [
+       "KC",
+       7.0
+      ]
+     ],
+     "topBench": [
+      [
+       "Aaron Jones Sr.",
+       15.8
+      ],
+      [
+       "Audric Estime",
+       10.6
+      ],
+      [
+       "Tre Tucker",
+       0.0
+      ]
+     ],
+     "race": "playoffs",
+     "top3NowStatus": "eliminated"
+    }
+   ],
+   "allScores": {
+    "Jalowiecki": 134.8,
+    "VinegarStrokes44": 118.4,
+    "Brozerker": 109.4,
+    "Talk Purdy To Me": 104.4,
+    "Cookie Monster": 101.7,
+    "The Treemeister": 96.9,
+    "Scissor Me Timbers": 85.5,
+    "mpeerless": 85.3,
+    "Egbuka Matata": 82.0,
+    "jcrispino11": 71.7,
+    "Tucker Kraft Foods": 70.0,
+    "Ninerninersix": 66.3,
+    "Sunday Scaries": 64.5,
+    "SuperKamarioWorld": 59.7,
+    "Drake “Mac Jones” Maye": 54.4,
+    "Brock’s Love Hall": 49.9
+   }
+  }
+ },
+ "narrative": {
+  "sections": [
+   {
+    "dialogue": "Wes: Good evening, BSFFL. If you were expecting Ron Burgundy, I have wonderful news: you're getting me instead. I'm Wes Mantooth, Channel 9 Evening News, and as of this moment, Channel 9 is running this broadcast.\nRon: Wes! This is a Channel 4 special report. Get away from my desk, you scoundrel.\nWes: Your desk, Ron? My name's on the teleprompter. It's the final week of the regular season, and the people deserve a professional. Roll it."
+   },
+   {
+    "heading": "What's on the Line",
+    "table": "stakes",
+    "dialogue": "Wes: Same stakes as last week, with one less week to settle them. First place takes 40% of the pot and the Golden Jacket, second takes 20%, third takes 10%, and the top three pick their first-round playoff opponents.\nDirk: Dirk Dunbar, Channel 9 Sports. Every team can win up to 15 more all-play games, and four teams are already eliminated. Drake “Mac Jones” Maye joined Cookie Monster, Ninerninersix and Brock's Love Hall after a 1-14 week. My condolences. Not really."
+   },
+   {
+    "heading": "Channel 4's Report Card",
+    "table": "reportCard",
+    "dialogue": "Wes: Last week, Channel 4 told you what to watch for. Let's grade it. Their big headline: Brozerker found a quarterback in Michael Penix Jr. Brozerker did not start Michael Penix Jr. They started Tommy DeVito, who scored 21.7, and went 13-2. Channel 4 got the result right by accident.\nChamp: The result is what counts, Wes! WHAMMY!\nWes: They called SuperKamarioWorld the hottest projection in town. Projected 99.8, scored 59.7, went 2-13, and their odds of finishing in the money fell from 33% to 3%. They said Scissor Me Timbers would slide out of the money. Scissor Me Timbers is still third. And they promised a Detroit vs. Atlanta shootout for jcrispino11: Jared Goff scored 15.3, Bijan Robinson 12.2, Drake London 18.8, and jcrispino11 went 6-9.\nChamp: We also told Jalowiecki to keep the door shut, and they scored 134.8 and went 15-0!\nWes: Even a broken clock, Champ. Even a broken clock."
+   },
+   {
+    "heading": "The Race for the Golden Jacket",
+    "table": "money",
+    "dialogue": "Wes: Here's the money board, presented properly. Brozerker sits at 142-53, eleven wins clear of Tucker Kraft Foods with 15 left to play, and has already clinched a paid spot. The simulation gives Brozerker a 95% chance at the Golden Jacket.\nDirk: The math is simple. If Brozerker beats five teams this week, the jacket is theirs no matter what anyone else does. Only Tucker Kraft Foods and Scissor Me Timbers can still catch them, and both need Brozerker to fall apart. Below them, second and third are a three-team fight between Tucker Kraft Foods, Scissor Me Timbers and The Treemeister."
+   },
+   {
+    "heading": "1st: Brozerker, Five Wins From the Jacket",
+    "teams": [
+     "Brozerker"
+    ],
+    "dialogue": "Wes: Brozerker, 142-53, with the most points in the league at 1,351.1. They change quarterbacks more often than Ron changes his cologne. This week it's Jacoby Brissett, projected 13.1 against Tampa Bay.\nDirk: Brozerker projects 94.2, fifth in the league, which should be plenty. Jaxon Smith-Njigba projects 18.7 against the Giants after just 4.2 last week, so Carnell Tate had to carry them with 27.7. Christian Watson is listed Questionable. Five wins, and they can start fitting the jacket."
+   },
+   {
+    "heading": "2nd: Tucker Kraft Foods, Holding On",
+    "teams": [
+     "Tucker Kraft Foods"
+    ],
+    "dialogue": "Wes: Tucker Kraft Foods scored 70.0 last week and went 5-10. Channel 4 praised their namesake as a real brand. Tucker Kraft scored 2.7.\nBrian: In my defense, Wes, it was a very good brand on paper.\nWes: Still, they're second at 131-64, one win ahead of Scissor Me Timbers and 8.7 points ahead if they tie. They project 102.1 this week, the best in the league, with an 82% chance to finish in the money. The catch: Jahmyr Gibbs and Joe Burrow are both listed Questionable, and that's their whole season right there."
+   },
+   {
+    "heading": "3rd: Scissor Me Timbers, Still Standing",
+    "teams": [
+     "Scissor Me Timbers"
+    ],
+    "dialogue": "Wes: Scissor Me Timbers, the team Channel 4 wrote off, is 130-65. That's one win behind Tucker Kraft Foods for second and five ahead of The Treemeister. They have a 76% chance to finish in the money and 38% to take second.\nDirk: They project 94.0, sixth best. CeeDee Lamb is on bye with Dallas, and Tee Higgins, Josh Jacobs and Malik Nabers are all listed Questionable. But they found a kicker: Matt Gay is in for Brandon Aubrey, who's on bye. Channel 4 begged for that one, so I'll let them have it."
+   },
+   {
+    "heading": "4th: The Treemeister, Five Wins From the Money",
+    "teams": [
+     "The Treemeister"
+    ],
+    "dialogue": "Wes: The Treemeister went 10-5 last week and climbed to fourth at 125-70, five wins behind Scissor Me Timbers. They have more points than anyone in this race except Brozerker, so they'd win any tie. Their chance of a paid spot is 38%.\nDirk: And they project 98.2, second best in the league. Zach Charbonnet scored 25.5 last week and projects 14.4 against the Giants, 3.0 above his average. Jayden Daniels is listed Questionable. If The Treemeister finishes five places ahead of Scissor Me Timbers this week, they're getting paid."
+   },
+   {
+    "heading": "5th and 6th: SuperKamarioWorld and jcrispino11, Playoff-Bound",
+    "teams": [
+     "SuperKamarioWorld",
+     "jcrispino11"
+    ],
+    "dialogue": "Wes: SuperKamarioWorld and jcrispino11 are tied at 119-76. Both are locked into the playoffs and both are 11 wins out of third, so SuperKamarioWorld has a 3% chance at the money and jcrispino11 1%. Jared Goff draws Tennessee, but jcrispino11 projects 82.7, 14th in the league, with Javonte Williams on bye.\nRon: For the record, Channel 4 stands by its analysis of SuperKamarioWorld.\nWes: Of course you do, Ron. They scored 59.7."
+   },
+   {
+    "heading": "The Race for 8th",
+    "table": "bubble",
+    "dialogue": "Wes: The final playoff spot is a two-team fight. VinegarStrokes44 went 14-1 last week and jumped from 10th to 8th at 98-97, one win ahead of Egbuka Matata at 97-98. Jalowiecki is all but locked in at 109-86.\nDirk: VinegarStrokes44 also holds the tiebreak by 39.8 points. So Egbuka Matata needs to finish at least two places ahead of them this week, or one place ahead while outscoring them by more than 39.8. Talk Purdy To Me and Sunday Scaries are 10 wins back at 1% each."
+   },
+   {
+    "heading": "7th: Jalowiecki, Door Shut",
+    "teams": [
+     "Jalowiecki"
+    ],
+    "dialogue": "Wes: Jalowiecki put up 134.8 last week, the best score in the league, and went 15-0. Pat Bryant scored 27.5. Pat Bryant! I didn't know Pat Bryant was a person.\nVeronica: Channel 4 told them to keep the door shut, Wes, and they did. They're 109-86, 12 wins clear of ninth, and virtually locked into the playoffs."
+   },
+   {
+    "heading": "8th: VinegarStrokes44, the Comeback",
+    "teams": [
+     "VinegarStrokes44"
+    ],
+    "dialogue": "Wes: VinegarStrokes44 scored 118.4 last week behind Justin Jefferson's 34.4 and Rome Odunze's 27.4. Channel 4 said they'd have no quarterback this week. They found one: Shedeur Sanders, projected 13.2 against Atlanta, 4.3 above his average, with Dak Prescott on bye.\nDirk: The catch: they project 88.9, eighth in the league, while Egbuka Matata projects 97.6. If both teams score their projections, Egbuka Matata takes eighth back. VinegarStrokes44 has a 59% chance to hold on."
+   },
+   {
+    "heading": "9th: Egbuka Matata, One Win Back",
+    "teams": [
+     "Egbuka Matata"
+    ],
+    "dialogue": "Wes: Egbuka Matata found a kicker last week, just as Channel 4 pleaded. Wil Lutz scored 14.0. The rest of the team scored 68.0, and they went 7-8 and slipped to ninth.\nDirk: This week they're dangerous. Kenneth Walker III projects 21.1 against Cincinnati, C.J. Stroud projects 19.8, and the team projects 97.6, third best in the league. Their playoff odds are 39%, but the projections say they get in."
+   },
+   {
+    "heading": "The Long Shots",
+    "teams": [
+     "Talk Purdy To Me",
+     "Sunday Scaries"
+    ],
+    "dialogue": "Wes: Talk Purdy To Me and Sunday Scaries are both 88-107, ten wins out of eighth with 1% chances. Talk Purdy To Me went 12-3 last week with Brock Purdy scoring 29.3. Sunday Scaries went 3-12: Sam Darnold scored 6.3 while Baker Mayfield sat on their bench with 20.4. mpeerless is still mathematically alive at 86-109. Barely.\nBrick: I sit on my bench sometimes. Nobody ever scores."
+   },
+   {
+    "heading": "Bye-Week and Injury Watch",
+    "table": "watch",
+    "dialogue": "Wes: Your final bye-week list. Dallas and Arizona are off, which takes out CeeDee Lamb, Dak Prescott, George Pickens, Trey McBride and Javonte Williams. Talk Purdy To Me still needs a kicker.\nVeronica: And with Jahmyr Gibbs, Joe Burrow, Jayden Daniels, Tee Higgins and Malik Nabers all listed Questionable, check your lineups before kickoff. Some of us still care about the viewers, Wes."
+   },
+   {
+    "dialogue": "Champ: WHAMMY! We're back! Somebody unplugged Wes's microphone, and it may have been me.\nRon: Thank you, Champ. Whatever Wes Mantooth tells you, this has been a Channel 4 special report. Good luck in the final week, BSFFL. Stay classy."
+   }
+  ]
+ }
+}
