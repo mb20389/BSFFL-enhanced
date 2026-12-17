@@ -7,6 +7,11 @@
 //
 //   ?key=<CRON_SECRET>&data=playoff-race&week=12
 //        live JSON for writing a new playoff race report (week = last finished week)
+//   ?key=<CRON_SECRET>&data=playoff-preview&matchups=1-6,2-8,3-5,4-7&semis=fixed
+//        live JSON for a playoff preview (first-round seed pairs; semis=fixed
+//        keeps the bracket, semis=reseed pairs the best remaining seed with the worst)
+//   ?key=<CRON_SECRET>&data=week-review&week=14&prev=<report slug>
+//        how a week went vs. an earlier report's projections (for "reportCard")
 //   ?key=<CRON_SECRET>&slug=<report>
 //        preview a committed report in the browser (&format=text for plain text)
 //   ?key=<CRON_SECRET>&slug=<report>&send=1&to=test|league
@@ -15,6 +20,7 @@
 import { getCurrentSeasonConfig } from "../../lib/leagues";
 import { recipientsFor, sendRecap, siteUrl } from "../../lib/recap";
 import { buildPlayoffRaceData } from "../../lib/special/playoffRace";
+import { buildPlayoffPreviewData, buildWeekReview } from "../../lib/special/playoffPreview";
 import { renderSpecialHtml, renderSpecialText } from "../../lib/special/email";
 import { REPORTS } from "../../lib/special/reports";
 import { isAuthorized } from "./cron/weekly-recap";
@@ -31,6 +37,22 @@ export default async function handler(req, res) {
       if (!Number.isInteger(week) || week < 1) return res.status(400).json({ error: "Invalid week" });
       const data = await buildPlayoffRaceData(getCurrentSeasonConfig(), week);
       return res.status(200).json(data);
+    }
+
+    if (req.query.data === "playoff-preview") {
+      const semis = req.query.semis === "reseed" ? "reseed" : "fixed";
+      const data = await buildPlayoffPreviewData(getCurrentSeasonConfig(), {
+        matchups: req.query.matchups,
+        semis,
+      });
+      return res.status(200).json(data);
+    }
+
+    if (req.query.data === "week-review") {
+      const prev = REPORTS[req.query.prev];
+      const week = Number(req.query.week);
+      if (!prev || !Number.isInteger(week)) return res.status(400).json({ error: "Need prev=<report slug> and week" });
+      return res.status(200).json(await buildWeekReview(getCurrentSeasonConfig(), prev.data, week));
     }
 
     const report = REPORTS[req.query.slug];
