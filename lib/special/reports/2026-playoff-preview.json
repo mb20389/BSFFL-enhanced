@@ -5,10 +5,6 @@
  "title": "The Playoffs",
  "subtitle": "Champ Kind and the Channel 4 News Team preview the bracket",
  "preheader": "Brozerker has the Golden Jacket. Now eight teams play for the title.",
- "scheduledSend": {
-  "at": "2026-12-17T23:00:00Z",
-  "to": "league"
- },
  "data": {
   "season": "2026",
   "leagueName": "BSFFL",
